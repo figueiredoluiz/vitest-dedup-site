@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T05:57:47.589Z",
+ "updatedAt": "2026-12-01T14:02:50.136Z",
  "days": [
   {
    "date": "2026-10-19",
@@ -473,6 +473,17 @@
    "findings": 1379,
    "errors": 33,
    "skipped": 3
+  },
+  {
+   "date": "2026-12-01",
+   "source": "github-trending-daily",
+   "analyzerVersion": "0.11.0",
+   "scanned": 64,
+   "repos": 14,
+   "tests": 39798,
+   "findings": 1380,
+   "errors": 33,
+   "skipped": 3
   }
  ],
  "repos": {
@@ -627,9 +638,20 @@
      "comparablePercent": 92.2,
      "findings": 345,
      "errors": 19
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 3,
+     "analyzerVersion": "0.11.0",
+     "headSha": "a4427ded510a2fe84dddf7f79fc6b2e1cd45d2af",
+     "stars": 125041,
+     "tests": 13011,
+     "comparablePercent": 92.1,
+     "findings": 344,
+     "errors": 19
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "iptv-org/iptv": {
    "name": "iptv-org/iptv",
@@ -793,9 +815,20 @@
      "comparablePercent": 94.7,
      "findings": 362,
      "errors": 2
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 7,
+     "analyzerVersion": "0.11.0",
+     "headSha": "e2ecb3a12e31722067ef5ba2433b18008eea7bed",
+     "stars": 61754,
+     "tests": 7642,
+     "comparablePercent": 94.8,
+     "findings": 363,
+     "errors": 2
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "JacobLinCool/d1-manager": {
    "name": "JacobLinCool/d1-manager",
@@ -1701,9 +1734,20 @@
      "comparablePercent": 98,
      "findings": 85,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 9,
+     "analyzerVersion": "0.11.0",
+     "headSha": "98fc80b765146445d00fd198e2cda0b239345a10",
+     "stars": 27116,
+     "tests": 659,
+     "comparablePercent": 98,
+     "findings": 85,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "google-gemini/gemini-cli": {
    "name": "google-gemini/gemini-cli",
@@ -2011,9 +2055,20 @@
      "comparablePercent": 91.3,
      "findings": 21,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 1,
+     "analyzerVersion": "0.11.0",
+     "headSha": "bdb4b8769a14aafb8af3d49fa19bee761820bc10",
+     "stars": 214184,
+     "tests": 984,
+     "comparablePercent": 91.4,
+     "findings": 21,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "thedotmack/claude-mem": {
    "name": "thedotmack/claude-mem",
@@ -3060,9 +3115,20 @@
      "comparablePercent": 99.5,
      "findings": 9,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 12,
+     "analyzerVersion": "0.11.0",
+     "headSha": "fae1f720d6a18631c1ee2c2aff8c928f274773c1",
+     "stars": 4061,
+     "tests": 319,
+     "comparablePercent": 96.9,
+     "findings": 10,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "tranxuanthang/lrcget": {
    "name": "tranxuanthang/lrcget",
@@ -4055,9 +4121,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 10,
+     "analyzerVersion": "0.11.0",
+     "headSha": "f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5",
+     "stars": 2213,
+     "tests": 5,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "mainsail-crew/mainsail": {
    "name": "mainsail-crew/mainsail",
@@ -4204,9 +4281,20 @@
      "comparablePercent": 100,
      "findings": 13,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 13,
+     "analyzerVersion": "0.11.0",
+     "headSha": "ff70ceb3c49a309e2f367288da21843a4ce5e649",
+     "stars": 2256,
+     "tests": 51,
+     "comparablePercent": 100,
+     "findings": 13,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "HKUDS/DeepTutor": {
    "name": "HKUDS/DeepTutor",
@@ -5788,9 +5876,20 @@
      "comparablePercent": 96.6,
      "findings": 330,
      "errors": 4
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 5,
+     "analyzerVersion": "0.11.0",
+     "headSha": "5ef1c351f2e66fff6a15a39d61b352746afd57b0",
+     "stars": 76162,
+     "tests": 5181,
+     "comparablePercent": 96.6,
+     "findings": 330,
+     "errors": 4
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "immich-app/immich": {
    "name": "immich-app/immich",
@@ -6214,9 +6313,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 4,
+     "analyzerVersion": "0.11.0",
+     "headSha": "926f826eaef6179c092a936eede6c7363e425975",
+     "stars": 159960,
+     "tests": 4,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "vercel/next.js": {
    "name": "vercel/next.js",
@@ -6799,9 +6909,20 @@
      "comparablePercent": 93.4,
      "findings": 6,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 6,
+     "analyzerVersion": "0.11.0",
+     "headSha": "bb1b2017a2766d55db0f770eaad18468d88ab9a7",
+     "stars": 90083,
+     "tests": 168,
+     "comparablePercent": 92.3,
+     "findings": 6,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "prometheus/prometheus": {
    "name": "prometheus/prometheus",
@@ -6976,9 +7097,20 @@
      "comparablePercent": 89.7,
      "findings": 97,
      "errors": 8
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 8,
+     "analyzerVersion": "0.11.0",
+     "headSha": "caba92afbb7e0e3a955562bfddb33d9f7b1b3fd3",
+     "stars": 37043,
+     "tests": 7166,
+     "comparablePercent": 89.7,
+     "findings": 97,
+     "errors": 8
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "tldraw/tldraw": {
    "name": "tldraw/tldraw",
@@ -7658,9 +7790,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 14,
+     "analyzerVersion": "0.11.0",
+     "headSha": "530ffef6a4a406e90e86bb3d79f72fb8da9b66c0",
+     "stars": 187,
+     "tests": 27,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "alibaba/open-code-review": {
    "name": "alibaba/open-code-review",
@@ -8445,9 +8588,20 @@
      "comparablePercent": 96,
      "findings": 87,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 2,
+     "analyzerVersion": "0.11.0",
+     "headSha": "7e27087a5342453dd09f2a602022ff6f4301af6f",
+     "stars": 81116,
+     "tests": 2037,
+     "comparablePercent": 96,
+     "findings": 87,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   },
   "visgl/deck.gl": {
    "name": "visgl/deck.gl",
@@ -8572,9 +8726,20 @@
      "comparablePercent": 87.7,
      "findings": 24,
      "errors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "rank": 11,
+     "analyzerVersion": "0.11.0",
+     "headSha": "8afb5e208643977e295e636b1f29f1ccdb0d8810",
+     "stars": 14848,
+     "tests": 2544,
+     "comparablePercent": 87.7,
+     "findings": 24,
+     "errors": 0
     }
    ],
-   "latest": "2026-11-30"
+   "latest": "2026-12-01"
   }
  }
 }
