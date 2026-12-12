@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T13:31:04.751Z",
+ "updatedAt": "2026-12-12T13:33:02.490Z",
  "days": [
   {
    "date": "2026-10-19",
@@ -594,6 +594,17 @@
    "findings": 3119,
    "errors": 18,
    "skipped": 4
+  },
+  {
+   "date": "2026-12-12",
+   "source": "github-trending-daily",
+   "analyzerVersion": "0.12.0",
+   "scanned": 53,
+   "repos": 16,
+   "tests": 106205,
+   "findings": 2750,
+   "errors": 13,
+   "skipped": 3
   }
  ],
  "repos": {
@@ -1097,9 +1108,20 @@
      "comparablePercent": 98.2,
      "findings": 86,
      "errors": 0
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 2,
+     "analyzerVersion": "0.12.0",
+     "headSha": "a7180b8dd89bfca99c26816e4e4f1b6262263be3",
+     "stars": 93241,
+     "tests": 4477,
+     "comparablePercent": 98.2,
+     "findings": 89,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-12"
   },
   "flizzywine/dsh-tavern": {
    "name": "flizzywine/dsh-tavern",
@@ -1253,9 +1275,20 @@
      "comparablePercent": 99.2,
      "findings": 25,
      "errors": 0
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 16,
+     "analyzerVersion": "0.12.0",
+     "headSha": "7b59519a89855182e8829bd040f6f691b5ee178c",
+     "stars": 87,
+     "tests": 371,
+     "comparablePercent": 99.2,
+     "findings": 25,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-12"
   },
   "supabase/supabase": {
    "name": "supabase/supabase",
@@ -3296,9 +3329,20 @@
      "comparablePercent": 99.3,
      "findings": 8,
      "errors": 0
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 13,
+     "analyzerVersion": "0.12.0",
+     "headSha": "d505845f918e946ec300af7b36efc107e2f66e9e",
+     "stars": 41485,
+     "tests": 134,
+     "comparablePercent": 99.3,
+     "findings": 8,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-12"
   },
   "frappe/crm": {
    "name": "frappe/crm",
@@ -3924,9 +3968,20 @@
      "comparablePercent": 100,
      "findings": 13,
      "errors": 1
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 15,
+     "analyzerVersion": "0.12.0",
+     "headSha": "58eba220a4fe0d288c09dd98978bffea25ee5a73",
+     "stars": 3456,
+     "tests": 142,
+     "comparablePercent": 100,
+     "findings": 13,
+     "errors": 1
     }
    ],
-   "latest": "2026-12-09"
+   "latest": "2026-12-12"
   },
   "vaibhav-kakde-in/mdhero": {
    "name": "vaibhav-kakde-in/mdhero",
@@ -4610,9 +4665,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 14,
+     "analyzerVersion": "0.12.0",
+     "headSha": "5cef573933663c4673c6e0093f1df04e68018b1a",
+     "stars": 4575,
+     "tests": 3,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-12"
   },
   "yuhonas/free-exercise-db": {
    "name": "yuhonas/free-exercise-db",
@@ -5724,9 +5790,20 @@
      "comparablePercent": 97.2,
      "findings": 1056,
      "errors": 1
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 1,
+     "analyzerVersion": "0.12.0",
+     "headSha": "13e08920f94d9205a21b18abf7c870ec770ab3d1",
+     "stars": 8077,
+     "tests": 26043,
+     "comparablePercent": 97.2,
+     "findings": 1056,
+     "errors": 1
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-12"
   },
   "CopilotKit/CopilotKit": {
    "name": "CopilotKit/CopilotKit",
@@ -6337,9 +6414,20 @@
      "comparablePercent": 91.6,
      "findings": 236,
      "errors": 4
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 10,
+     "analyzerVersion": "0.12.0",
+     "headSha": "3645e238fbdc0cd401ed2fa928fee974e1b200a0",
+     "stars": 10562,
+     "tests": 6661,
+     "comparablePercent": 72.2,
+     "findings": 266,
+     "errors": 2
     }
    ],
-   "latest": "2026-11-12"
+   "latest": "2026-12-12"
   },
   "Rule-34/App": {
    "name": "Rule-34/App",
@@ -7402,9 +7490,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 7,
+     "analyzerVersion": "0.12.0",
+     "headSha": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
+     "stars": 160882,
+     "tests": 4,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-12"
   },
   "vercel/next.js": {
    "name": "vercel/next.js",
@@ -11047,9 +11146,20 @@
      "comparablePercent": 97,
      "findings": 302,
      "errors": 4
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 4,
+     "analyzerVersion": "0.12.0",
+     "headSha": "787f87af8420e55fb7f3c51e254db696e6eb3ab2",
+     "stars": 3457,
+     "tests": 10028,
+     "comparablePercent": 95.7,
+     "findings": 300,
+     "errors": 4
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-12"
   },
   "honojs/hono": {
    "name": "honojs/hono",
@@ -11132,9 +11242,20 @@
      "comparablePercent": 100,
      "findings": 3,
      "errors": 0
+    },
+    {
+     "date": "2026-12-12",
+     "rank": 3,
+     "analyzerVersion": "0.12.0",
+     "headSha": "50cb0e5224fc2a26b92a5966eff21cb243c3fcf5",
+     "stars": 6156,
+     "tests": 24,
+     "comparablePercent": 100,
+     "findings": 3,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-12"
   },
   "AienTech/dossier": {
    "name": "AienTech/dossier",
@@ -11152,6 +11273,108 @@
     }
    ],
    "latest": "2026-12-11"
+  },
+  "spin311/epic-free-games-claim": {
+   "name": "spin311/epic-free-games-claim",
+   "appearances": [
+    {
+     "date": "2026-12-12",
+     "rank": 5,
+     "analyzerVersion": "0.12.0",
+     "headSha": "1dbaf48cf136dd618a2ed0f59b51bd4430ab6a8a",
+     "stars": 964,
+     "tests": 1154,
+     "comparablePercent": 99.3,
+     "findings": 82,
+     "errors": 0
+    }
+   ],
+   "latest": "2026-12-12"
+  },
+  "Prism-Shadow/penguin-harness": {
+   "name": "Prism-Shadow/penguin-harness",
+   "appearances": [
+    {
+     "date": "2026-12-12",
+     "rank": 6,
+     "analyzerVersion": "0.12.0",
+     "headSha": "d81c37cd93e744ac07cf1e8fa2a302c109ccb3d4",
+     "stars": 3806,
+     "tests": 16600,
+     "comparablePercent": 96,
+     "findings": 272,
+     "errors": 1
+    }
+   ],
+   "latest": "2026-12-12"
+  },
+  "davidondrej/cloudroom": {
+   "name": "davidondrej/cloudroom",
+   "appearances": [
+    {
+     "date": "2026-12-12",
+     "rank": 8,
+     "analyzerVersion": "0.12.0",
+     "headSha": "6ab7156e68ed79fe5c7cc95134f5afb1f8f61a19",
+     "stars": 2442,
+     "tests": 16424,
+     "comparablePercent": 99.3,
+     "findings": 436,
+     "errors": 1
+    }
+   ],
+   "latest": "2026-12-12"
+  },
+  "BytePioneer-AI/codex-host": {
+   "name": "BytePioneer-AI/codex-host",
+   "appearances": [
+    {
+     "date": "2026-12-12",
+     "rank": 9,
+     "analyzerVersion": "0.12.0",
+     "headSha": "d835e16dee6ea13c0d8af5ba84206470f3b62653",
+     "stars": 4053,
+     "tests": 14673,
+     "comparablePercent": 99.4,
+     "findings": 84,
+     "errors": 2
+    }
+   ],
+   "latest": "2026-12-12"
+  },
+  "EveryInc/compound-engineering-plugin": {
+   "name": "EveryInc/compound-engineering-plugin",
+   "appearances": [
+    {
+     "date": "2026-12-12",
+     "rank": 11,
+     "analyzerVersion": "0.12.0",
+     "headSha": "e0f0e825bed60dbbee0f3d3a2463e2c6975aea39",
+     "stars": 26432,
+     "tests": 3,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
+    }
+   ],
+   "latest": "2026-12-12"
+  },
+  "EthanYoQ/Pagekin": {
+   "name": "EthanYoQ/Pagekin",
+   "appearances": [
+    {
+     "date": "2026-12-12",
+     "rank": 12,
+     "analyzerVersion": "0.12.0",
+     "headSha": "274eada3ec9a1fc71dcd5f5646b8618b8e6e8ea7",
+     "stars": 3254,
+     "tests": 9464,
+     "comparablePercent": 98.2,
+     "findings": 116,
+     "errors": 1
+    }
+   ],
+   "latest": "2026-12-12"
   }
  }
 }
