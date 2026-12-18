@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T04:31:51.197Z",
+ "updatedAt": "2026-12-18T03:49:10.112Z",
  "days": [
   {
    "date": "2026-10-19",
@@ -660,6 +660,17 @@
    "findings": 2062,
    "errors": 14,
    "skipped": 1
+  },
+  {
+   "date": "2026-12-18",
+   "source": "github-trending-daily",
+   "analyzerVersion": "0.12.0",
+   "scanned": 42,
+   "repos": 12,
+   "tests": 164564,
+   "findings": 3894,
+   "errors": 44,
+   "skipped": 2
   }
  ],
  "repos": {
@@ -1374,9 +1385,20 @@
      "comparablePercent": 99.3,
      "findings": 29,
      "errors": 0
+    },
+    {
+     "date": "2026-12-18",
+     "rank": 12,
+     "analyzerVersion": "0.12.0",
+     "headSha": "62f1f3fed6061185fd506146c04071c875743faa",
+     "stars": 89,
+     "tests": 409,
+     "comparablePercent": 99.3,
+     "findings": 29,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   "supabase/supabase": {
    "name": "supabase/supabase",
@@ -5624,9 +5646,20 @@
      "comparablePercent": 92,
      "findings": 1544,
      "errors": 13
+    },
+    {
+     "date": "2026-12-18",
+     "rank": 1,
+     "analyzerVersion": "0.12.0",
+     "headSha": "53de54da1687be447312fdbf0efaf11ea837fdc8",
+     "stars": 109703,
+     "tests": 43821,
+     "comparablePercent": 92,
+     "findings": 1551,
+     "errors": 13
     }
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   "processing/p5.js": {
    "name": "processing/p5.js",
@@ -6787,9 +6820,20 @@
      "comparablePercent": 96.6,
      "findings": 260,
      "errors": 1
+    },
+    {
+     "date": "2026-12-18",
+     "rank": 7,
+     "analyzerVersion": "0.12.0",
+     "headSha": "6393fb210c017f699f83a4c11b763c11c4821b16",
+     "stars": 7429,
+     "tests": 13699,
+     "comparablePercent": 98.8,
+     "findings": 589,
+     "errors": 1
     }
    ],
-   "latest": "2026-11-01"
+   "latest": "2026-12-18"
   },
   "a2ui-project/a2ui": {
    "name": "a2ui-project/a2ui",
@@ -8007,9 +8051,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-18",
+     "rank": 8,
+     "analyzerVersion": "0.12.0",
+     "headSha": "e18db2e4badac10eb50c219483694b6cccf1faea",
+     "stars": 161388,
+     "tests": 4,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   "vercel/next.js": {
    "name": "vercel/next.js",
@@ -8052,9 +8107,20 @@
      "comparablePercent": 73.2,
      "findings": 250,
      "errors": 8
+    },
+    {
+     "date": "2026-12-18",
+     "rank": 11,
+     "analyzerVersion": "0.12.0",
+     "headSha": "08e038d09e5a5d26895a4266e1109410228cbd5e",
+     "stars": 91565,
+     "tests": 20985,
+     "comparablePercent": 96.9,
+     "findings": 626,
+     "errors": 16
     }
    ],
-   "latest": "2026-11-05"
+   "latest": "2026-12-18"
   },
   "jo-duchan/tapflow": {
    "name": "jo-duchan/tapflow",
@@ -8221,9 +8287,20 @@
      "comparablePercent": 100,
      "findings": 60,
      "errors": 1
+    },
+    {
+     "date": "2026-12-18",
+     "rank": 9,
+     "analyzerVersion": "0.12.0",
+     "headSha": "29824d5625ede419ac8cdae418c8f4c72c6270f7",
+     "stars": 7394,
+     "tests": 957,
+     "comparablePercent": 100,
+     "findings": 60,
+     "errors": 1
     }
    ],
-   "latest": "2026-11-08"
+   "latest": "2026-12-18"
   },
   "lobehub/lobehub": {
    "name": "lobehub/lobehub",
@@ -8975,9 +9052,20 @@
      "comparablePercent": 98.5,
      "findings": 402,
      "errors": 7
+    },
+    {
+     "date": "2026-12-18",
+     "rank": 3,
+     "analyzerVersion": "0.12.0",
+     "headSha": "59113409ca0a1ac2ffe49a15960fbdac7ae2cbd3",
+     "stars": 503067,
+     "tests": 55626,
+     "comparablePercent": 98.3,
+     "findings": 596,
+     "errors": 11
     }
    ],
-   "latest": "2026-11-08"
+   "latest": "2026-12-18"
   },
   "Unleash/unleash": {
    "name": "Unleash/unleash",
@@ -11200,9 +11288,20 @@
      "comparablePercent": 99.5,
      "findings": 22,
      "errors": 0
+    },
+    {
+     "date": "2026-12-18",
+     "rank": 2,
+     "analyzerVersion": "0.12.0",
+     "headSha": "9cea3bb4289d459e172a23b49fc2a202fb8ec3c9",
+     "stars": 19325,
+     "tests": 394,
+     "comparablePercent": 99.5,
+     "findings": 22,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   "ggml-org/llama.cpp": {
    "name": "ggml-org/llama.cpp",
@@ -12187,6 +12286,74 @@
     }
    ],
    "latest": "2026-12-17"
+  },
+  "clash-verge-rev/clash-verge-rev": {
+   "name": "clash-verge-rev/clash-verge-rev",
+   "appearances": [
+    {
+     "date": "2026-12-18",
+     "rank": 4,
+     "analyzerVersion": "0.12.0",
+     "headSha": "bd5df461bd84930dc7e264350eb88639fad1177a",
+     "stars": 165496,
+     "tests": 32,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
+    }
+   ],
+   "latest": "2026-12-18"
+  },
+  "yikart/AiToEarn": {
+   "name": "yikart/AiToEarn",
+   "appearances": [
+    {
+     "date": "2026-12-18",
+     "rank": 5,
+     "analyzerVersion": "0.12.0",
+     "headSha": "86c5dbc1e422fcc2f71e72cbc52f77192c468c6b",
+     "stars": 29995,
+     "tests": 788,
+     "comparablePercent": 7.7,
+     "findings": 3,
+     "errors": 0
+    }
+   ],
+   "latest": "2026-12-18"
+  },
+  "truefoundry/trueforge": {
+   "name": "truefoundry/trueforge",
+   "appearances": [
+    {
+     "date": "2026-12-18",
+     "rank": 6,
+     "analyzerVersion": "0.12.0",
+     "headSha": "209f007c0f5199d4dc6e4d706ba08465e3e88bbb",
+     "stars": 7238,
+     "tests": 2886,
+     "comparablePercent": 100,
+     "findings": 98,
+     "errors": 1
+    }
+   ],
+   "latest": "2026-12-18"
+  },
+  "cloudflare/cloudflare-os": {
+   "name": "cloudflare/cloudflare-os",
+   "appearances": [
+    {
+     "date": "2026-12-18",
+     "rank": 10,
+     "analyzerVersion": "0.12.0",
+     "headSha": "19ad1723e28ceb97b126f1e3370a1559652b2899",
+     "stars": 12090,
+     "tests": 24963,
+     "comparablePercent": 95.5,
+     "findings": 320,
+     "errors": 1
+    }
+   ],
+   "latest": "2026-12-18"
   }
  }
 }
