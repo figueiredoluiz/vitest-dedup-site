@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T03:44:17.460Z",
+ "updatedAt": "2026-12-20T03:30:29.544Z",
  "days": [
   {
    "date": "2026-10-19",
@@ -682,6 +682,17 @@
    "findings": 2465,
    "errors": 20,
    "skipped": 0
+  },
+  {
+   "date": "2026-12-20",
+   "source": "github-trending-daily",
+   "analyzerVersion": "0.12.0",
+   "scanned": 39,
+   "repos": 12,
+   "tests": 20959,
+   "findings": 935,
+   "errors": 8,
+   "skipped": 1
   }
  ],
  "repos": {
@@ -7532,9 +7543,20 @@
      "comparablePercent": 100,
      "findings": 24,
      "errors": 0
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 4,
+     "analyzerVersion": "0.12.0",
+     "headSha": "57b42822b1d63d013e46cf47fe9d1dcaf47e54af",
+     "stars": 122379,
+     "tests": 312,
+     "comparablePercent": 100,
+     "findings": 24,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-14"
+   "latest": "2026-12-20"
   },
   "mattpocock/sandcastle": {
    "name": "mattpocock/sandcastle",
@@ -8139,9 +8161,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 7,
+     "analyzerVersion": "0.12.0",
+     "headSha": "8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4",
+     "stars": 161545,
+     "tests": 4,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-19"
+   "latest": "2026-12-20"
   },
   "vercel/next.js": {
    "name": "vercel/next.js",
@@ -10132,9 +10165,20 @@
      "comparablePercent": 95.2,
      "findings": 148,
      "errors": 2
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 6,
+     "analyzerVersion": "0.12.0",
+     "headSha": "1ff38611f020c2d171c289bcfe4e570b7927c269",
+     "stars": 23136,
+     "tests": 5212,
+     "comparablePercent": 94.7,
+     "findings": 150,
+     "errors": 2
     }
    ],
-   "latest": "2026-11-19"
+   "latest": "2026-12-20"
   },
   "LodyAI/Lody": {
    "name": "LodyAI/Lody",
@@ -12117,9 +12161,20 @@
      "comparablePercent": 99.2,
      "findings": 13,
      "errors": 0
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 5,
+     "analyzerVersion": "0.12.0",
+     "headSha": "4810ce947a132941817d8b5eedad8906f440cb2f",
+     "stars": 6180,
+     "tests": 3153,
+     "comparablePercent": 99.3,
+     "findings": 13,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-11"
+   "latest": "2026-12-20"
   },
   "spin311/epic-free-games-claim": {
    "name": "spin311/epic-free-games-claim",
@@ -12438,9 +12493,20 @@
      "comparablePercent": 7.7,
      "findings": 3,
      "errors": 0
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 2,
+     "analyzerVersion": "0.12.0",
+     "headSha": "13c893d103f98d1698ab12749072ff88c48c3995",
+     "stars": 30539,
+     "tests": 788,
+     "comparablePercent": 7.7,
+     "findings": 3,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-19"
+   "latest": "2026-12-20"
   },
   "truefoundry/trueforge": {
    "name": "truefoundry/trueforge",
@@ -12534,9 +12600,20 @@
      "comparablePercent": 100,
      "findings": 16,
      "errors": 0
+    },
+    {
+     "date": "2026-12-20",
+     "rank": 1,
+     "analyzerVersion": "0.12.0",
+     "headSha": "ed347197909f79b550e0a58b6d9ce31c24d1d2e1",
+     "stars": 11146,
+     "tests": 230,
+     "comparablePercent": 100,
+     "findings": 16,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-19"
+   "latest": "2026-12-20"
   },
   "Kilo-Org/kilocode": {
    "name": "Kilo-Org/kilocode",
@@ -12571,6 +12648,108 @@
     }
    ],
    "latest": "2026-12-19"
+  },
+  "westpoint-io/mimik": {
+   "name": "westpoint-io/mimik",
+   "appearances": [
+    {
+     "date": "2026-12-20",
+     "rank": 3,
+     "analyzerVersion": "0.12.0",
+     "headSha": "aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c",
+     "stars": 2721,
+     "tests": 2328,
+     "comparablePercent": 99.5,
+     "findings": 186,
+     "errors": 1
+    }
+   ],
+   "latest": "2026-12-20"
+  },
+  "sickn33/agentic-awesome-skills": {
+   "name": "sickn33/agentic-awesome-skills",
+   "appearances": [
+    {
+     "date": "2026-12-20",
+     "rank": 8,
+     "analyzerVersion": "0.12.0",
+     "headSha": "8d8669e867541f05c3f4de63ccd7d3a15f497452",
+     "stars": 52218,
+     "tests": 531,
+     "comparablePercent": 98.1,
+     "findings": 18,
+     "errors": 0
+    }
+   ],
+   "latest": "2026-12-20"
+  },
+  "HKUDS/Vibe-Trading": {
+   "name": "HKUDS/Vibe-Trading",
+   "appearances": [
+    {
+     "date": "2026-12-20",
+     "rank": 9,
+     "analyzerVersion": "0.12.0",
+     "headSha": "83294caed618e69d77523effaad5a29bfa47b288",
+     "stars": 40778,
+     "tests": 358,
+     "comparablePercent": 100,
+     "findings": 5,
+     "errors": 0
+    }
+   ],
+   "latest": "2026-12-20"
+  },
+  "tobi/qmd": {
+   "name": "tobi/qmd",
+   "appearances": [
+    {
+     "date": "2026-12-20",
+     "rank": 10,
+     "analyzerVersion": "0.12.0",
+     "headSha": "efce8a2f0e4a4e0a7de00757e1dd4c786691d779",
+     "stars": 32149,
+     "tests": 1835,
+     "comparablePercent": 99.5,
+     "findings": 145,
+     "errors": 2
+    }
+   ],
+   "latest": "2026-12-20"
+  },
+  "cynicalight/NeoRead": {
+   "name": "cynicalight/NeoRead",
+   "appearances": [
+    {
+     "date": "2026-12-20",
+     "rank": 11,
+     "analyzerVersion": "0.12.0",
+     "headSha": "3f199e759f7915d68afc50a9a5376fcd74fc1232",
+     "stars": 1020,
+     "tests": 2919,
+     "comparablePercent": 97.1,
+     "findings": 16,
+     "errors": 0
+    }
+   ],
+   "latest": "2026-12-20"
+  },
+  "hoppscotch/hoppscotch": {
+   "name": "hoppscotch/hoppscotch",
+   "appearances": [
+    {
+     "date": "2026-12-20",
+     "rank": 12,
+     "analyzerVersion": "0.12.0",
+     "headSha": "f690151d3f262c97305f87ddf141c6c39699b21e",
+     "stars": 81169,
+     "tests": 3289,
+     "comparablePercent": 85.2,
+     "findings": 359,
+     "errors": 3
+    }
+   ],
+   "latest": "2026-12-20"
   }
  }
 }
