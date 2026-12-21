@@ -1,0 +1,2559 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T03:49:57.237Z",
+ "source": "github-trending-daily",
+ "analyzerVersion": "0.12.0",
+ "scanned": 44,
+ "repos": [
+  {
+   "name": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "description": "High performance self-hosted photo and video management solution.",
+   "language": "TypeScript",
+   "stars": 123079,
+   "starsToday": 682,
+   "lists": [
+    "all",
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "5b14411764a781db201da9f6ae9752f7809ae50e",
+   "scanMs": 2291,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 312,
+    "unresolved": 0,
+    "files": 364
+   },
+   "comparablePercent": 100,
+   "exclusions": [],
+   "findings": {
+    "total": 24,
+    "errors": 0,
+    "warnings": 24,
+    "byRule": {
+     "parameterization-candidate": 24
+    }
+   },
+   "top": [
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "7 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 7 tests form one cluster, reported as a single finding instead of 21 pairwise findings (spanni",
+     "titles": [
+      "boundingBoxOverlap > should return 0 for non-overlapping boxes",
+      "boundingBoxOverlap > should return 0.5 for 50% overlap",
+      "boundingBoxOverlap > should return 0.25 for 25% overlap",
+      "boundingBoxOverlap > should return 1 when boxA is fully contained in boxB"
+     ],
+     "locations": [
+      {
+       "path": "server/src/utils/editor.spec.ts",
+       "line": 13,
+       "endLine": 17,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/server/src/utils/editor.spec.ts#L13-L17"
+      },
+      {
+       "path": "server/src/utils/editor.spec.ts",
+       "line": 19,
+       "endLine": 23,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/server/src/utils/editor.spec.ts#L19-L23"
+      },
+      {
+       "path": "server/src/utils/editor.spec.ts",
+       "line": 25,
+       "endLine": 29,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/server/src/utils/editor.spec.ts#L25-L29"
+      },
+      {
+       "path": "server/src/utils/editor.spec.ts",
+       "line": 31,
+       "endLine": 35,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/server/src/utils/editor.spec.ts#L31-L35"
+      }
+     ],
+     "more": 3
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "5 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 5 tests form one cluster, reported as a single finding instead of 10 pairwise findings (spanni",
+     "titles": [
+      "checkFaceVisibility > should mark face as visible when fully inside crop area",
+      "checkFaceVisibility > should mark face as hidden when fully outside crop area",
+      "checkFaceVisibility > should mark face as visible when at least 50% overlaps with crop",
+      "checkFaceVisibility > should mark face as hidden when less than 50% overlaps with crop"
+     ],
+     "locations": [
+      {
+       "path": "server/src/utils/editor.spec.ts",
+       "line": 118,
+       "endLine": 126,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/server/src/utils/editor.spec.ts#L118-L126"
+      },
+      {
+       "path": "server/src/utils/editor.spec.ts",
+       "line": 128,
+       "endLine": 136,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/server/src/utils/editor.spec.ts#L128-L136"
+      },
+      {
+       "path": "server/src/utils/editor.spec.ts",
+       "line": 138,
+       "endLine": 147,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/server/src/utils/editor.spec.ts#L138-L147"
+      },
+      {
+       "path": "server/src/utils/editor.spec.ts",
+       "line": 149,
+       "endLine": 158,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/server/src/utils/editor.spec.ts#L149-L158"
+      }
+     ],
+     "more": 1
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "5 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 5 tests form one cluster, reported as a single finding instead of 10 pairwise findings (spanni",
+     "titles": [
+      "findClosestTimelineMonthForDate > should handle year boundaries correctly (2023-12 vs 2024-01)",
+      "findClosestTimelineMonthForDate > should correctly calculate distance across years",
+      "findClosestTimelineMonthForDate > should handle target before all months",
+      "findClosestTimelineMonthForDate > should handle target after all months"
+     ],
+     "locations": [
+      {
+       "path": "web/src/lib/managers/timeline-manager/internal/search-support.svelte.spec.ts",
+       "line": 43,
+       "endLine": 49,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/web/src/lib/managers/timeline-manager/internal/search-support.svelte.spec.ts#L43-L49"
+      },
+      {
+       "path": "web/src/lib/managers/timeline-manager/internal/search-support.svelte.spec.ts",
+       "line": 51,
+       "endLine": 56,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/web/src/lib/managers/timeline-manager/internal/search-support.svelte.spec.ts#L51-L56"
+      },
+      {
+       "path": "web/src/lib/managers/timeline-manager/internal/search-support.svelte.spec.ts",
+       "line": 58,
+       "endLine": 62,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/web/src/lib/managers/timeline-manager/internal/search-support.svelte.spec.ts#L58-L62"
+      },
+      {
+       "path": "web/src/lib/managers/timeline-manager/internal/search-support.svelte.spec.ts",
+       "line": 64,
+       "endLine": 68,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/web/src/lib/managers/timeline-manager/internal/search-support.svelte.spec.ts#L64-L68"
+      }
+     ],
+     "more": 1
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "findSidecar > should find sidecar file with photo.xmp naming convention",
+      "findSidecar > should find sidecar file with photo.ext.xmp naming convention"
+     ],
+     "locations": [
+      {
+       "path": "packages/cli/src/commands/asset.spec.ts",
+       "line": 398,
+       "endLine": 404,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/packages/cli/src/commands/asset.spec.ts#L398-L404"
+      },
+      {
+       "path": "packages/cli/src/commands/asset.spec.ts",
+       "line": 406,
+       "endLine": 412,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/packages/cli/src/commands/asset.spec.ts#L406-L412"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "deleteFiles > should delete asset and sidecar file when main file is deleted",
+      "deleteFiles > should not delete sidecar file when delete option is false"
+     ],
+     "locations": [
+      {
+       "path": "packages/cli/src/commands/asset.spec.ts",
+       "line": 444,
+       "endLine": 452,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/packages/cli/src/commands/asset.spec.ts#L444-L452"
+      },
+      {
+       "path": "packages/cli/src/commands/asset.spec.ts",
+       "line": 454,
+       "endLine": 462,
+       "url": "https://github.com/immich-app/immich/blob/5b14411764a781db201da9f6ae9752f7809ae50e/packages/cli/src/commands/asset.spec.ts#L454-L462"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "language": "Python",
+   "stars": 52913,
+   "starsToday": 613,
+   "lists": [
+    "all"
+   ],
+   "defaultBranch": "main",
+   "headSha": "b73b14ee447e54fc4f8d65cd9319157aa8fa3a28",
+   "scanMs": 5332,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 535,
+    "unresolved": 10,
+    "files": 348
+   },
+   "comparablePercent": 98.1,
+   "exclusions": [
+    {
+     "reason": "unresolved-context",
+     "files": 4,
+     "tests": 10
+    }
+   ],
+   "findings": {
+    "total": 18,
+    "errors": 0,
+    "warnings": 18,
+    "byRule": {
+     "parameterization-candidate": 1,
+     "near-duplicate-test": 2,
+     "cross-file-duplicate": 15
+    }
+   },
+   "top": [
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "knowledge-agent > its AGENTS.md is in force: the sign-off",
+      "knowledge-agent > its AGENTS.md is in force: the sign-off"
+     ],
+     "locations": [
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/knowledge-agent.live.test.ts",
+       "line": 15,
+       "endLine": 17,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/knowledge-agent.live.test.ts#L15-L17"
+      },
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/knowledge-agent.live.test.ts",
+       "line": 15,
+       "endLine": 17,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/knowledge-agent.live.test.ts#L15-L17"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "knowledge-agent > answers a covered topic from its knowledge file, and cites it",
+      "knowledge-agent > answers a covered topic from its knowledge file, and cites it"
+     ],
+     "locations": [
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/knowledge-agent.live.test.ts",
+       "line": 19,
+       "endLine": 23,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/knowledge-agent.live.test.ts#L19-L23"
+      },
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/knowledge-agent.live.test.ts",
+       "line": 19,
+       "endLine": 23,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/knowledge-agent.live.test.ts#L19-L23"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "knowledge-agent > refuses a topic its files do not cover",
+      "knowledge-agent > refuses a topic its files do not cover"
+     ],
+     "locations": [
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/knowledge-agent.live.test.ts",
+       "line": 25,
+       "endLine": 29,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/knowledge-agent.live.test.ts#L25-L29"
+      },
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/knowledge-agent.live.test.ts",
+       "line": 25,
+       "endLine": 29,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/knowledge-agent.live.test.ts#L25-L29"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "research-agent > its AGENTS.md is in force: the sign-off",
+      "research-agent > its AGENTS.md is in force: the sign-off"
+     ],
+     "locations": [
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/research-agent.live.test.ts",
+       "line": 20,
+       "endLine": 23,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/research-agent.live.test.ts#L20-L23"
+      },
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/research-agent.live.test.ts",
+       "line": 20,
+       "endLine": 23,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/research-agent.live.test.ts#L20-L23"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "research-agent > researches with Perplexity and cites a source",
+      "research-agent > researches with Perplexity and cites a source"
+     ],
+     "locations": [
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/research-agent.live.test.ts",
+       "line": 25,
+       "endLine": 29,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk/examples/research-agent.live.test.ts#L25-L29"
+      },
+      {
+       "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/research-agent.live.test.ts",
+       "line": 25,
+       "endLine": 29,
+       "url": "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/plugins/agentic-awesome-skills-claude/skills/embedded-agents-messages-api/examples/research-agent.live.test.ts#L25-L29"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "language": "Rust",
+   "stars": 11910,
+   "starsToday": 533,
+   "lists": [
+    "all"
+   ],
+   "defaultBranch": "main",
+   "headSha": "30532f0c8e924bf5530d131590f3a5272b28361a",
+   "scanMs": 2980,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 230,
+    "unresolved": 0,
+    "files": 258
+   },
+   "comparablePercent": 100,
+   "exclusions": [],
+   "findings": {
+    "total": 16,
+    "errors": 0,
+    "warnings": 16,
+    "byRule": {
+     "parameterization-candidate": 16
+    }
+   },
+   "top": [
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "leaves a person's draft alone",
+      "sends nothing while the host has chat off"
+     ],
+     "locations": [
+      {
+       "path": "browser-meeting-extension/test/meeting-chat.test.ts",
+       "line": 105,
+       "endLine": 111,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/browser-meeting-extension/test/meeting-chat.test.ts#L105-L111"
+      },
+      {
+       "path": "browser-meeting-extension/test/meeting-chat.test.ts",
+       "line": 113,
+       "endLine": 119,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/browser-meeting-extension/test/meeting-chat.test.ts#L113-L119"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "sends nothing while the host has chat off",
+      "gives up when the person never joins the call"
+     ],
+     "locations": [
+      {
+       "path": "browser-meeting-extension/test/meeting-chat.test.ts",
+       "line": 113,
+       "endLine": 119,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/browser-meeting-extension/test/meeting-chat.test.ts#L113-L119"
+      },
+      {
+       "path": "browser-meeting-extension/test/meeting-chat.test.ts",
+       "line": 121,
+       "endLine": 125,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/browser-meeting-extension/test/meeting-chat.test.ts#L121-L125"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "shouldReplaceEditorContent > does not replace content while IME composition is active",
+      "shouldReplaceEditorContent > allows focused content sync after composition ends when enabled"
+     ],
+     "locations": [
+      {
+       "path": "packages/editor/src/note/index.test.ts",
+       "line": 44,
+       "endLine": 54,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/packages/editor/src/note/index.test.ts#L44-L54"
+      },
+      {
+       "path": "packages/editor/src/note/index.test.ts",
+       "line": 56,
+       "endLine": 66,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/packages/editor/src/note/index.test.ts#L56-L66"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "getEditorCompositionWaitMs > waits through active IME composition",
+      "getEditorCompositionWaitMs > returns zero for a reset inactive composition state"
+     ],
+     "locations": [
+      {
+       "path": "packages/editor/src/note/index.test.ts",
+       "line": 70,
+       "endLine": 77,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/packages/editor/src/note/index.test.ts#L70-L77"
+      },
+      {
+       "path": "packages/editor/src/note/index.test.ts",
+       "line": 103,
+       "endLine": 110,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/packages/editor/src/note/index.test.ts#L103-L110"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "getEditorCompositionWaitMs > returns the remaining post-composition grace window",
+      "getEditorCompositionWaitMs > returns zero after the post-composition grace window"
+     ],
+     "locations": [
+      {
+       "path": "packages/editor/src/note/index.test.ts",
+       "line": 79,
+       "endLine": 89,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/packages/editor/src/note/index.test.ts#L79-L89"
+      },
+      {
+       "path": "packages/editor/src/note/index.test.ts",
+       "line": 91,
+       "endLine": 101,
+       "url": "https://github.com/fastrepl/anarlog/blob/30532f0c8e924bf5530d131590f3a5272b28361a/packages/editor/src/note/index.test.ts#L91-L101"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "tashfeenahmed/freellmapi",
+   "url": "https://github.com/tashfeenahmed/freellmapi",
+   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "language": "TypeScript",
+   "stars": 67559,
+   "starsToday": 337,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "54e5e4e82180cf1a172b1fea02ab7a3c77679935",
+   "scanMs": 6077,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 7602,
+    "unresolved": 127,
+    "files": 655
+   },
+   "comparablePercent": 98.3,
+   "exclusions": [
+    {
+     "reason": "unresolved-context",
+     "files": 28,
+     "tests": 114
+    },
+    {
+     "reason": "order-dependent-state",
+     "files": 4,
+     "tests": 13
+    }
+   ],
+   "findings": {
+    "total": 272,
+    "errors": 3,
+    "warnings": 269,
+    "byRule": {
+     "parameterization-candidate": 260,
+     "duplicate-test-name": 2,
+     "duplicate-test": 3,
+     "cross-file-duplicate": 1,
+     "near-duplicate-test": 6
+    }
+   },
+   "top": [
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "baseBlockCause > baseBlockCause with vision line and cooldown gives chain_exhausted (base treats vision as filter)",
+      "blockCause > baseBlockCause with vision line and cooldown gives chain_exhausted (2 params only)"
+     ],
+     "locations": [
+      {
+       "path": "server/src/__tests__/lib/block-cause.test.ts",
+       "line": 71,
+       "endLine": 73,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/lib/block-cause.test.ts#L71-L73"
+      },
+      {
+       "path": "server/src/__tests__/lib/block-cause.test.ts",
+       "line": 116,
+       "endLine": 118,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/lib/block-cause.test.ts#L116-L118"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "LLMTR provider > rejects invalid credentials (403)",
+      "LLMTR provider > #1390: a plain 403 with an ordinary auth message still reports invalid"
+     ],
+     "locations": [
+      {
+       "path": "server/src/__tests__/providers/llmtr.test.ts",
+       "line": 74,
+       "endLine": 77,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/providers/llmtr.test.ts#L74-L77"
+      },
+      {
+       "path": "server/src/__tests__/providers/llmtr.test.ts",
+       "line": 95,
+       "endLine": 98,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/providers/llmtr.test.ts#L95-L98"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "isRetryableError > provider tool-call generation 400s fail over (#168) > but a bare validation \"400 Bad Request\" (our own schema) is still NOT retryable",
+      "isRetryableError > 403 model not on this key's tier fails over instead of 502 (issue #256) > still treats a bare 400 validation error as non-retryable"
+     ],
+     "locations": [
+      {
+       "path": "server/src/__tests__/routes/proxy-retry.test.ts",
+       "line": 155,
+       "endLine": 157,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/routes/proxy-retry.test.ts#L155-L157"
+      },
+      {
+       "path": "server/src/__tests__/routes/proxy-retry.test.ts",
+       "line": 192,
+       "endLine": 194,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/routes/proxy-retry.test.ts#L192-L194"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "messageHasImage > is false for string content and text-only arrays",
+      "messageHasImage vs old hasImages (#32) > messageHasImage is false for text-only messages"
+     ],
+     "locations": [
+      {
+       "path": "server/src/__tests__/lib/content.test.ts",
+       "line": 88,
+       "endLine": 94,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/lib/content.test.ts#L88-L94"
+      },
+      {
+       "path": "server/src/__tests__/lib/inbound-chat-image-type.test.ts",
+       "line": 28,
+       "endLine": 34,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/lib/inbound-chat-image-type.test.ts#L28-L34"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "near-duplicate-test",
+     "severity": "warning",
+     "verdict": "similar-uncertain",
+     "message": "2 tests execute the same behavior events in the same order under an equivalent context, but their normalized bodies differ; a supported normalization may explain the similarity, but equivalence is not proven, so the likely remedy is to cons",
+     "titles": [
+      "parseTaskTypeHeader > reads an explicit code/chat declaration",
+      "parseTaskTypeHeader > treats the header as case-insensitive and trims whitespace"
+     ],
+     "locations": [
+      {
+       "path": "server/src/__tests__/lib/task-type.test.ts",
+       "line": 12,
+       "endLine": 15,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/lib/task-type.test.ts#L12-L15"
+      },
+      {
+       "path": "server/src/__tests__/lib/task-type.test.ts",
+       "line": 17,
+       "endLine": 20,
+       "url": "https://github.com/tashfeenahmed/freellmapi/blob/54e5e4e82180cf1a172b1fea02ab7a3c77679935/server/src/__tests__/lib/task-type.test.ts#L17-L20"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "yikart/AiToEarn",
+   "url": "https://github.com/yikart/AiToEarn",
+   "description": "Let's use AI to Earn!",
+   "language": "TypeScript",
+   "stars": 30677,
+   "starsToday": 167,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "13c893d103f98d1698ab12749072ff88c48c3995",
+   "scanMs": 15134,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 788,
+    "unresolved": 727,
+    "files": 161
+   },
+   "comparablePercent": 7.7,
+   "exclusions": [
+    {
+     "reason": "helper-export-unreadable",
+     "files": 133,
+     "tests": 727
+    }
+   ],
+   "findings": {
+    "total": 3,
+    "errors": 0,
+    "warnings": 3,
+    "byRule": {
+     "parameterization-candidate": 3
+    }
+   },
+   "top": [
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "createContentGenerationTaskSchema > defaults to the configured Claude model",
+      "createContentGenerationTaskSchema > accepts a configured Anthropic-compatible third-party model"
+     ],
+     "locations": [
+      {
+       "path": "project/aitoearn-backend/apps/aitoearn-ai/src/core/agent/agent.dto.spec.ts",
+       "line": 15,
+       "endLine": 21,
+       "url": "https://github.com/yikart/AiToEarn/blob/13c893d103f98d1698ab12749072ff88c48c3995/project/aitoearn-backend/apps/aitoearn-ai/src/core/agent/agent.dto.spec.ts#L15-L21"
+      },
+      {
+       "path": "project/aitoearn-backend/apps/aitoearn-ai/src/core/agent/agent.dto.spec.ts",
+       "line": 23,
+       "endLine": 30,
+       "url": "https://github.com/yikart/AiToEarn/blob/13c893d103f98d1698ab12749072ff88c48c3995/project/aitoearn-backend/apps/aitoearn-ai/src/core/agent/agent.dto.spec.ts#L23-L30"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "poll > maps timeout errors when errorMapper is provided",
+      "poll > maps completed without data when errorMapper is provided"
+     ],
+     "locations": [
+      {
+       "path": "project/aitoearn-backend/libs/common/src/utils/poll.util.spec.ts",
+       "line": 23,
+       "endLine": 44,
+       "url": "https://github.com/yikart/AiToEarn/blob/13c893d103f98d1698ab12749072ff88c48c3995/project/aitoearn-backend/libs/common/src/utils/poll.util.spec.ts#L23-L44"
+      },
+      {
+       "path": "project/aitoearn-backend/libs/common/src/utils/poll.util.spec.ts",
+       "line": 70,
+       "endLine": 90,
+       "url": "https://github.com/yikart/AiToEarn/blob/13c893d103f98d1698ab12749072ff88c48c3995/project/aitoearn-backend/libs/common/src/utils/poll.util.spec.ts#L70-L90"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "poll > keeps default completed-without-data errors when no errorMapper is provided",
+      "poll > keeps default timeout errors when no errorMapper is provided"
+     ],
+     "locations": [
+      {
+       "path": "project/aitoearn-backend/libs/common/src/utils/poll.util.spec.ts",
+       "line": 121,
+       "endLine": 130,
+       "url": "https://github.com/yikart/AiToEarn/blob/13c893d103f98d1698ab12749072ff88c48c3995/project/aitoearn-backend/libs/common/src/utils/poll.util.spec.ts#L121-L130"
+      },
+      {
+       "path": "project/aitoearn-backend/libs/common/src/utils/poll.util.spec.ts",
+       "line": 132,
+       "endLine": 141,
+       "url": "https://github.com/yikart/AiToEarn/blob/13c893d103f98d1698ab12749072ff88c48c3995/project/aitoearn-backend/libs/common/src/utils/poll.util.spec.ts#L132-L141"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "thedotmack/claude-mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "language": "TypeScript",
+   "stars": 123624,
+   "starsToday": 144,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "72eed313d8d19e7e24400f41cd88c809cc83dd6d",
+   "scanMs": 20914,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 169,
+    "unresolved": 4,
+    "files": 2194
+   },
+   "comparablePercent": 97.6,
+   "exclusions": [
+    {
+     "reason": "unresolved-context",
+     "files": 3,
+     "tests": 4
+    }
+   ],
+   "findings": {
+    "total": 2,
+    "errors": 0,
+    "warnings": 2,
+    "byRule": {
+     "parameterization-candidate": 2
+    }
+   },
+   "top": [
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "token verification (real path) > does not honor the removed legacy bypass on a production URL",
+      "token verification (real path) > authorizes when verify returns the matching canonical userId"
+     ],
+     "locations": [
+      {
+       "path": "services/sync-hub/test/auth.test.ts",
+       "line": 41,
+       "endLine": 46,
+       "url": "https://github.com/thedotmack/claude-mem/blob/72eed313d8d19e7e24400f41cd88c809cc83dd6d/services/sync-hub/test/auth.test.ts#L41-L46"
+      },
+      {
+       "path": "services/sync-hub/test/auth.test.ts",
+       "line": 48,
+       "endLine": 51,
+       "url": "https://github.com/thedotmack/claude-mem/blob/72eed313d8d19e7e24400f41cd88c809cc83dd6d/services/sync-hub/test/auth.test.ts#L48-L51"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "token verification (real path) > authorizes when verify returns the matching canonical userId",
+      "token verification (real path) > accepts the snake_case user_id variant"
+     ],
+     "locations": [
+      {
+       "path": "services/sync-hub/test/auth.test.ts",
+       "line": 48,
+       "endLine": 51,
+       "url": "https://github.com/thedotmack/claude-mem/blob/72eed313d8d19e7e24400f41cd88c809cc83dd6d/services/sync-hub/test/auth.test.ts#L48-L51"
+      },
+      {
+       "path": "services/sync-hub/test/auth.test.ts",
+       "line": 53,
+       "endLine": 56,
+       "url": "https://github.com/thedotmack/claude-mem/blob/72eed313d8d19e7e24400f41cd88c809cc83dd6d/services/sync-hub/test/auth.test.ts#L53-L56"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "westpoint-io/mimik",
+   "url": "https://github.com/westpoint-io/mimik",
+   "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+   "language": "TypeScript",
+   "stars": 2799,
+   "starsToday": 98,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "dev",
+   "headSha": "aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c",
+   "scanMs": 3293,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 2328,
+    "unresolved": 12,
+    "files": 215
+   },
+   "comparablePercent": 99.5,
+   "exclusions": [
+    {
+     "reason": "unresolved-context",
+     "files": 4,
+     "tests": 12
+    }
+   ],
+   "findings": {
+    "total": 186,
+    "errors": 1,
+    "warnings": 185,
+    "byRule": {
+     "near-duplicate-test": 1,
+     "parameterization-candidate": 184,
+     "duplicate-test": 1
+    }
+   },
+   "top": [
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "validateApiKey > returns valid for a good key",
+      "validateApiKey > whether a key can spend > says nothing about providers that expose no spend information"
+     ],
+     "locations": [
+      {
+       "path": "packages/core/src/capture/ai/__tests__/validate.test.ts",
+       "line": 34,
+       "endLine": 37,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/ai/__tests__/validate.test.ts#L34-L37"
+      },
+      {
+       "path": "packages/core/src/capture/ai/__tests__/validate.test.ts",
+       "line": 364,
+       "endLine": 367,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/ai/__tests__/validate.test.ts#L364-L367"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "near-duplicate-test",
+     "severity": "warning",
+     "verdict": "similar-uncertain",
+     "message": "2 tests execute the same behavior events with at least one different ordering under an equivalent context; if the reordered statements are independent this may be redundant coverage, but equivalence is not proven, so the likely remedy is to",
+     "titles": [
+      "BlurManager start/stop races > does not mount the overlay when stop lands while the presets load",
+      "BlurManager start/stop races > removes the overlay on a stop after a completed start"
+     ],
+     "locations": [
+      {
+       "path": "apps/extension/src/blur/__tests__/manager.test.ts",
+       "line": 50,
+       "endLine": 57,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/apps/extension/src/blur/__tests__/manager.test.ts#L50-L57"
+      },
+      {
+       "path": "apps/extension/src/blur/__tests__/manager.test.ts",
+       "line": 131,
+       "endLine": 138,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/apps/extension/src/blur/__tests__/manager.test.ts#L131-L138"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "14 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 14 tests form one cluster, reported as a single finding instead of 91 pairwise findings (span",
+     "titles": [
+      "buildFallbackDescription > generates click description using textContent",
+      "buildFallbackDescription > generates click link description when href is present",
+      "buildFallbackDescription > generates checkbox toggle for input[type=checkbox]",
+      "buildFallbackDescription > generates radio select for input[type=radio]"
+     ],
+     "locations": [
+      {
+       "path": "packages/core/src/capture/__tests__/step-description.test.ts",
+       "line": 25,
+       "endLine": 28,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/__tests__/step-description.test.ts#L25-L28"
+      },
+      {
+       "path": "packages/core/src/capture/__tests__/step-description.test.ts",
+       "line": 30,
+       "endLine": 33,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/__tests__/step-description.test.ts#L30-L33"
+      },
+      {
+       "path": "packages/core/src/capture/__tests__/step-description.test.ts",
+       "line": 35,
+       "endLine": 41,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/__tests__/step-description.test.ts#L35-L41"
+      },
+      {
+       "path": "packages/core/src/capture/__tests__/step-description.test.ts",
+       "line": 43,
+       "endLine": 49,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/__tests__/step-description.test.ts#L43-L49"
+      }
+     ],
+     "more": 10
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "13 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 13 tests form one cluster, reported as a single finding instead of 78 pairwise findings (span",
+     "titles": [
+      "unwrapQuotes > unwraps a description the model wrapped whole",
+      "unwrapQuotes > trims before and after unwrapping",
+      "unwrapQuotes > leaves a sentence that merely starts with a quoted value",
+      "unwrapQuotes > leaves a sentence that merely ends with a quoted value"
+     ],
+     "locations": [
+      {
+       "path": "packages/core/src/capture/ai/__tests__/text.test.ts",
+       "line": 5,
+       "endLine": 7,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/ai/__tests__/text.test.ts#L5-L7"
+      },
+      {
+       "path": "packages/core/src/capture/ai/__tests__/text.test.ts",
+       "line": 9,
+       "endLine": 11,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/ai/__tests__/text.test.ts#L9-L11"
+      },
+      {
+       "path": "packages/core/src/capture/ai/__tests__/text.test.ts",
+       "line": 13,
+       "endLine": 15,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/ai/__tests__/text.test.ts#L13-L15"
+      },
+      {
+       "path": "packages/core/src/capture/ai/__tests__/text.test.ts",
+       "line": 17,
+       "endLine": 19,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/ai/__tests__/text.test.ts#L17-L19"
+      }
+     ],
+     "more": 9
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "11 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 11 tests form one cluster, reported as a single finding instead of 55 pairwise findings (span",
+     "titles": [
+      "resolveVoiceApiKey > uses the voice key when the provider is openai and one is set",
+      "resolveVoiceApiKey > falls back to the ai key when the provider is openai and the voice key is empty",
+      "resolveVoiceApiKey > falls back when the voice key is missing entirely",
+      "resolveVoiceApiKey > resolves nothing when the provider is openai and both keys are empty"
+     ],
+     "locations": [
+      {
+       "path": "packages/core/src/capture/voice/__tests__/api-key.test.ts",
+       "line": 5,
+       "endLine": 10,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/voice/__tests__/api-key.test.ts#L5-L10"
+      },
+      {
+       "path": "packages/core/src/capture/voice/__tests__/api-key.test.ts",
+       "line": 12,
+       "endLine": 17,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/voice/__tests__/api-key.test.ts#L12-L17"
+      },
+      {
+       "path": "packages/core/src/capture/voice/__tests__/api-key.test.ts",
+       "line": 19,
+       "endLine": 24,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/voice/__tests__/api-key.test.ts#L19-L24"
+      },
+      {
+       "path": "packages/core/src/capture/voice/__tests__/api-key.test.ts",
+       "line": 26,
+       "endLine": 31,
+       "url": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/packages/core/src/capture/voice/__tests__/api-key.test.ts#L26-L31"
+      }
+     ],
+     "more": 7
+    }
+   ]
+  },
+  {
+   "name": "open-webui/open-webui",
+   "url": "https://github.com/open-webui/open-webui",
+   "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+   "language": "Svelte",
+   "stars": 161613,
+   "starsToday": 78,
+   "lists": [
+    "svelte"
+   ],
+   "defaultBranch": "main",
+   "headSha": "8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4",
+   "scanMs": 845,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 4,
+    "unresolved": 0,
+    "files": 1
+   },
+   "comparablePercent": 100,
+   "exclusions": [],
+   "findings": {
+    "total": 0,
+    "errors": 0,
+    "warnings": 0,
+    "byRule": {}
+   },
+   "top": []
+  },
+  {
+   "name": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "language": "TypeScript",
+   "stars": 23441,
+   "starsToday": 57,
+   "lists": [
+    "all",
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545",
+   "scanMs": 14392,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 5212,
+    "unresolved": 276,
+    "files": 823
+   },
+   "comparablePercent": 94.7,
+   "exclusions": [
+    {
+     "reason": "unresolved-context",
+     "files": 29,
+     "tests": 241
+    },
+    {
+     "reason": "registered-elsewhere",
+     "files": 7,
+     "tests": 15
+    },
+    {
+     "reason": "mock-factory-unreadable",
+     "files": 1,
+     "tests": 20
+    }
+   ],
+   "findings": {
+    "total": 150,
+    "errors": 2,
+    "warnings": 148,
+    "byRule": {
+     "parameterization-candidate": 145,
+     "duplicate-test": 2,
+     "duplicate-test-name": 1,
+     "near-duplicate-test": 2
+    }
+   },
+   "top": [
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "the exemption does not outlive the checkpoint > holds nothing for a pause raised before any tool ran",
+      "parkedBatchToolNames > names nothing for a checkpoint carrying no tool batch"
+     ],
+     "locations": [
+      {
+       "path": "integrations/aws-strands/typescript/src/__tests__/template-tool-filtering.test.ts",
+       "line": 571,
+       "endLine": 575,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/integrations/aws-strands/typescript/src/__tests__/template-tool-filtering.test.ts#L571-L575"
+      },
+      {
+       "path": "integrations/aws-strands/typescript/src/__tests__/template-tool-filtering.test.ts",
+       "line": 967,
+       "endLine": 971,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/integrations/aws-strands/typescript/src/__tests__/template-tool-filtering.test.ts#L967-L971"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "restores middleware error metadata with the original payload after client reduction",
+      "restores middleware error metadata with the original payload after client reduction"
+     ],
+     "locations": [
+      {
+       "path": "integrations/claude-agent-sdk/typescript/src/recovery.test.ts",
+       "line": 135,
+       "endLine": 169,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/integrations/claude-agent-sdk/typescript/src/recovery.test.ts#L135-L169"
+      },
+      {
+       "path": "integrations/claude-agent-sdk/typescript/src/recovery.test.ts",
+       "line": 525,
+       "endLine": 559,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/integrations/claude-agent-sdk/typescript/src/recovery.test.ts#L525-L559"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "near-duplicate-test",
+     "severity": "warning",
+     "verdict": "similar-uncertain",
+     "message": "2 tests execute the same behavior events in the same order under an equivalent context, but their normalized bodies differ; a supported normalization may explain the similarity, but equivalence is not proven, so the likely remedy is to cons",
+     "titles": [
+      "transformChunks subagentRunId propagation > should reject an owner change on the same chunk stream",
+      "transformChunks subagentRunId propagation > should reject an owner change even when the chunk carries no delta"
+     ],
+     "locations": [
+      {
+       "path": "sdks/typescript/packages/client/src/chunks/__tests__/subagent-chunks.test.ts",
+       "line": 196,
+       "endLine": 218,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/sdks/typescript/packages/client/src/chunks/__tests__/subagent-chunks.test.ts#L196-L218"
+      },
+      {
+       "path": "sdks/typescript/packages/client/src/chunks/__tests__/subagent-chunks.test.ts",
+       "line": 220,
+       "endLine": 239,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/sdks/typescript/packages/client/src/chunks/__tests__/subagent-chunks.test.ts#L220-L239"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "near-duplicate-test",
+     "severity": "warning",
+     "verdict": "similar-uncertain",
+     "message": "2 tests execute the same behavior events in the same order under an equivalent context, but their normalized bodies differ; a supported normalization may explain the similarity, but equivalence is not proven, so the likely remedy is to cons",
+     "titles": [
+      "transformChunks > should pass through non-chunk events",
+      "transformChunks > should pass through RAW events without transformation"
+     ],
+     "locations": [
+      {
+       "path": "sdks/typescript/packages/client/src/chunks/__tests__/transform.test.ts",
+       "line": 197,
+       "endLine": 210,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/sdks/typescript/packages/client/src/chunks/__tests__/transform.test.ts#L197-L210"
+      },
+      {
+       "path": "sdks/typescript/packages/client/src/chunks/__tests__/transform.test.ts",
+       "line": 373,
+       "endLine": 386,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/sdks/typescript/packages/client/src/chunks/__tests__/transform.test.ts#L373-L386"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "duplicate-test-name",
+     "severity": "warning",
+     "verdict": "name-collision",
+     "message": "2 tests in this file share the full title \"restores middleware error metadata with the original payload after client reduction\"",
+     "titles": [
+      "restores middleware error metadata with the original payload after client reduction",
+      "restores middleware error metadata with the original payload after client reduction"
+     ],
+     "locations": [
+      {
+       "path": "integrations/claude-agent-sdk/typescript/src/recovery.test.ts",
+       "line": 135,
+       "endLine": 169,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/integrations/claude-agent-sdk/typescript/src/recovery.test.ts#L135-L169"
+      },
+      {
+       "path": "integrations/claude-agent-sdk/typescript/src/recovery.test.ts",
+       "line": 525,
+       "endLine": 559,
+       "url": "https://github.com/ag-ui-protocol/ag-ui/blob/116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545/integrations/claude-agent-sdk/typescript/src/recovery.test.ts#L525-L559"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "AienTech/dossier",
+   "url": "https://github.com/AienTech/dossier",
+   "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+   "language": "TypeScript",
+   "stars": 6238,
+   "starsToday": 51,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "4810ce947a132941817d8b5eedad8906f440cb2f",
+   "scanMs": 10961,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 3153,
+    "unresolved": 22,
+    "files": 350
+   },
+   "comparablePercent": 99.3,
+   "exclusions": [
+    {
+     "reason": "registered-inside-function",
+     "files": 1,
+     "tests": 16
+    },
+    {
+     "reason": "unresolved-context",
+     "files": 1,
+     "tests": 5
+    },
+    {
+     "reason": "order-dependent-state",
+     "files": 1,
+     "tests": 1
+    }
+   ],
+   "findings": {
+    "total": 13,
+    "errors": 0,
+    "warnings": 13,
+    "byRule": {
+     "parameterization-candidate": 13
+    }
+   },
+   "top": [
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "Settings → Job agent > asks for the TypeSafe key when Jev scores without one (#274)",
+      "Settings → Job agent > says it doesn't search the Bundesagentur für Arbeit (#223)"
+     ],
+     "locations": [
+      {
+       "path": "src/app/(app)/settings/agent-section.test.tsx",
+       "line": 156,
+       "endLine": 160,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/app/(app)/settings/agent-section.test.tsx#L156-L160"
+      },
+      {
+       "path": "src/app/(app)/settings/agent-section.test.tsx",
+       "line": 162,
+       "endLine": 166,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/app/(app)/settings/agent-section.test.tsx#L162-L166"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "UsagePingDialog (#172) > sends a yes, and closes",
+      "UsagePingDialog (#172) > sends a no"
+     ],
+     "locations": [
+      {
+       "path": "src/app/(app)/usage-ping-dialog.test.tsx",
+       "line": 39,
+       "endLine": 45,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/app/(app)/usage-ping-dialog.test.tsx#L39-L45"
+      },
+      {
+       "path": "src/app/(app)/usage-ping-dialog.test.tsx",
+       "line": 47,
+       "endLine": 53,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/app/(app)/usage-ping-dialog.test.tsx#L47-L53"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "countPages > uses the paper's height",
+      "countPages > falls back to one page before layout"
+     ],
+     "locations": [
+      {
+       "path": "src/components/documents/document-preview.test.tsx",
+       "line": 61,
+       "endLine": 63,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/components/documents/document-preview.test.tsx#L61-L63"
+      },
+      {
+       "path": "src/components/documents/document-preview.test.tsx",
+       "line": 65,
+       "endLine": 67,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/components/documents/document-preview.test.tsx#L65-L67"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "resolveAiConfig > knows Mistral's address and a default model",
+      "resolveAiConfig > finds LM Studio on the Docker host, as patient as a local model"
+     ],
+     "locations": [
+      {
+       "path": "src/lib/ai/config.test.ts",
+       "line": 52,
+       "endLine": 60,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/lib/ai/config.test.ts#L52-L60"
+      },
+      {
+       "path": "src/lib/ai/config.test.ts",
+       "line": 62,
+       "endLine": 69,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/lib/ai/config.test.ts#L62-L69"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "extractJson > reads plain JSON",
+      "extractJson > reads a fenced block"
+     ],
+     "locations": [
+      {
+       "path": "src/lib/ai/structured-output.test.ts",
+       "line": 18,
+       "endLine": 20,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/lib/ai/structured-output.test.ts#L18-L20"
+      },
+      {
+       "path": "src/lib/ai/structured-output.test.ts",
+       "line": 22,
+       "endLine": 24,
+       "url": "https://github.com/AienTech/dossier/blob/4810ce947a132941817d8b5eedad8906f440cb2f/src/lib/ai/structured-output.test.ts#L22-L24"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "maillab/cloud-mail",
+   "url": "https://github.com/maillab/cloud-mail",
+   "description": "An all-in-one email service platform powered by Cloudflare  | 基于 Cloudflare 的一站式邮箱服务平台  | Cloudflare Email 邮箱 Mail",
+   "language": "JavaScript",
+   "stars": 17135,
+   "starsToday": 35,
+   "lists": [
+    "javascript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "20662c510dc575c93c630cbf4fbff8264d4aaa0f",
+   "scanMs": 800,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 2,
+    "unresolved": 2,
+    "files": 1
+   },
+   "comparablePercent": 0,
+   "exclusions": [
+    {
+     "reason": "helper-export-unreadable",
+     "files": 1,
+     "tests": 2
+    }
+   ],
+   "findings": {
+    "total": 0,
+    "errors": 0,
+    "warnings": 0,
+    "byRule": {}
+   },
+   "top": []
+  },
+  {
+   "name": "cline/cline",
+   "url": "https://github.com/cline/cline",
+   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+   "language": "TypeScript",
+   "stars": 72264,
+   "starsToday": 28,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "9989d14323e87ca176c90916100e9437751b9129",
+   "scanMs": 29228,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 7132,
+    "unresolved": 2206,
+    "files": 560
+   },
+   "comparablePercent": 69.1,
+   "exclusions": [
+    {
+     "reason": "helper-export-unreadable",
+     "files": 170,
+     "tests": 2087
+    },
+    {
+     "reason": "unresolved-context",
+     "files": 13,
+     "tests": 111
+    },
+    {
+     "reason": "registered-elsewhere",
+     "files": 4,
+     "tests": 8
+    }
+   ],
+   "findings": {
+    "total": 247,
+    "errors": 2,
+    "warnings": 245,
+    "byRule": {
+     "parameterization-candidate": 244,
+     "duplicate-test": 2,
+     "duplicate-test-name": 1
+    }
+   },
+   "top": [
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "createConnectorRuntimeTurnStream > surfaces normalized runtime failed errors",
+      "createConnectorRuntimeTurnStream > surfaces normalized runtime failed errors"
+     ],
+     "locations": [
+      {
+       "path": "apps/cli/src/connectors/runtime-turn.test.ts",
+       "line": 201,
+       "endLine": 246,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/apps/cli/src/connectors/runtime-turn.test.ts#L201-L246"
+      },
+      {
+       "path": "apps/cli/src/connectors/runtime-turn.test.ts",
+       "line": 248,
+       "endLine": 293,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/apps/cli/src/connectors/runtime-turn.test.ts#L248-L293"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "Remote Config Schema > RemoteConfigSchema > should accept minimal valid config",
+      "Remote Config Schema > RemoteConfigSchema > should allow undefined optional provider settings"
+     ],
+     "locations": [
+      {
+       "path": "sdk/packages/shared/src/remote-config/schema.test.ts",
+       "line": 554,
+       "endLine": 559,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/shared/src/remote-config/schema.test.ts#L554-L559"
+      },
+      {
+       "path": "sdk/packages/shared/src/remote-config/schema.test.ts",
+       "line": 613,
+       "endLine": 619,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/shared/src/remote-config/schema.test.ts#L613-L619"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "duplicate-test-name",
+     "severity": "warning",
+     "verdict": "name-collision",
+     "message": "2 tests in this file share the full title \"createConnectorRuntimeTurnStream > surfaces normalized runtime failed errors\"",
+     "titles": [
+      "createConnectorRuntimeTurnStream > surfaces normalized runtime failed errors",
+      "createConnectorRuntimeTurnStream > surfaces normalized runtime failed errors"
+     ],
+     "locations": [
+      {
+       "path": "apps/cli/src/connectors/runtime-turn.test.ts",
+       "line": 201,
+       "endLine": 246,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/apps/cli/src/connectors/runtime-turn.test.ts#L201-L246"
+      },
+      {
+       "path": "apps/cli/src/connectors/runtime-turn.test.ts",
+       "line": 248,
+       "endLine": 293,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/apps/cli/src/connectors/runtime-turn.test.ts#L248-L293"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "9 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 9 tests form one cluster, reported as a single finding instead of 36 pairwise findings (spanni",
+     "titles": [
+      "computeContentHash > parseCronSpecFile: one-off > fails without workspaceRoot",
+      "computeContentHash > parseCronSpecFile: one-off > fails when prompt and body both empty",
+      "computeContentHash > parseCronSpecFile: one-off > rejects schedule fields on one-off",
+      "computeContentHash > parseCronSpecFile: one-off > rejects event fields on one-off"
+     ],
+     "locations": [
+      {
+       "path": "sdk/packages/core/src/cron/specs/cron-spec-parser.test.ts",
+       "line": 103,
+       "endLine": 109,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/cron/specs/cron-spec-parser.test.ts#L103-L109"
+      },
+      {
+       "path": "sdk/packages/core/src/cron/specs/cron-spec-parser.test.ts",
+       "line": 111,
+       "endLine": 117,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/cron/specs/cron-spec-parser.test.ts#L111-L117"
+      },
+      {
+       "path": "sdk/packages/core/src/cron/specs/cron-spec-parser.test.ts",
+       "line": 119,
+       "endLine": 125,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/cron/specs/cron-spec-parser.test.ts#L119-L125"
+      },
+      {
+       "path": "sdk/packages/core/src/cron/specs/cron-spec-parser.test.ts",
+       "line": 127,
+       "endLine": 133,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/cron/specs/cron-spec-parser.test.ts#L127-L133"
+      }
+     ],
+     "more": 5
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "7 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 7 tests form one cluster, reported as a single finding instead of 21 pairwise findings (spanni",
+     "titles": [
+      "classifyProviderError > context_window_exceeded > classifies by explicit context_length_exceeded code alone",
+      "classifyProviderError > context_window_exceeded > classifies Anthropic prompt-too-long rejections",
+      "classifyProviderError > context_window_exceeded > classifies Cerebras reduce-the-length rejections",
+      "classifyProviderError > auth > classifies a structural 401 payload"
+     ],
+     "locations": [
+      {
+       "path": "sdk/packages/llms/src/providers/error-classification.test.ts",
+       "line": 58,
+       "endLine": 64,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/llms/src/providers/error-classification.test.ts#L58-L64"
+      },
+      {
+       "path": "sdk/packages/llms/src/providers/error-classification.test.ts",
+       "line": 66,
+       "endLine": 76,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/llms/src/providers/error-classification.test.ts#L66-L76"
+      },
+      {
+       "path": "sdk/packages/llms/src/providers/error-classification.test.ts",
+       "line": 89,
+       "endLine": 96,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/llms/src/providers/error-classification.test.ts#L89-L96"
+      },
+      {
+       "path": "sdk/packages/llms/src/providers/error-classification.test.ts",
+       "line": 118,
+       "endLine": 125,
+       "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/llms/src/providers/error-classification.test.ts#L118-L125"
+      }
+     ],
+     "more": 3
+    }
+   ]
+  },
+  {
+   "name": "flowsint/flowsint",
+   "url": "https://github.com/flowsint/flowsint",
+   "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
+   "language": "TypeScript",
+   "stars": 10418,
+   "starsToday": 13,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "351dffa4231cdb62d390de7288edade3651122b8",
+   "scanMs": 387,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 20,
+    "unresolved": 0,
+    "files": 3
+   },
+   "comparablePercent": 100,
+   "exclusions": [],
+   "findings": {
+    "total": 2,
+    "errors": 0,
+    "warnings": 2,
+    "byRule": {
+     "parameterization-candidate": 2
+    }
+   },
+   "top": [
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "Link > strips the unsafe href %j",
+      "Link > keeps a web link"
+     ],
+     "locations": [
+      {
+       "path": "flowsint-app/src/components/analyses/editor/extensions/link/link.test.ts",
+       "line": 15,
+       "endLine": 22,
+       "url": "https://github.com/flowsint/flowsint/blob/351dffa4231cdb62d390de7288edade3651122b8/flowsint-app/src/components/analyses/editor/extensions/link/link.test.ts#L15-L22"
+      },
+      {
+       "path": "flowsint-app/src/components/analyses/editor/extensions/link/link.test.ts",
+       "line": 24,
+       "endLine": 26,
+       "url": "https://github.com/flowsint/flowsint/blob/351dffa4231cdb62d390de7288edade3651122b8/flowsint-app/src/components/analyses/editor/extensions/link/link.test.ts#L24-L26"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "getListOfAllChildrenFromNodes > should handle nodes with neighbors",
+      "getListOfAllChildrenFromNodes > should handle nodes with links"
+     ],
+     "locations": [
+      {
+       "path": "flowsint-app/src/lib/tools.test.ts",
+       "line": 37,
+       "endLine": 40,
+       "url": "https://github.com/flowsint/flowsint/blob/351dffa4231cdb62d390de7288edade3651122b8/flowsint-app/src/lib/tools.test.ts#L37-L40"
+      },
+      {
+       "path": "flowsint-app/src/lib/tools.test.ts",
+       "line": 42,
+       "endLine": 52,
+       "url": "https://github.com/flowsint/flowsint/blob/351dffa4231cdb62d390de7288edade3651122b8/flowsint-app/src/lib/tools.test.ts#L42-L52"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "adobe/react-spectrum",
+   "url": "https://github.com/adobe/react-spectrum",
+   "description": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.",
+   "language": "TypeScript",
+   "stars": 16164,
+   "starsToday": 11,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "8681744bb18261b58bbbd6293594f33b4084ff39",
+   "scanMs": 11374,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 396,
+    "unresolved": 17,
+    "files": 507
+   },
+   "comparablePercent": 95.7,
+   "exclusions": [
+    {
+     "reason": "registered-elsewhere",
+     "files": 5,
+     "tests": 14
+    },
+    {
+     "reason": "registered-inside-function",
+     "files": 1,
+     "tests": 3
+    }
+   ],
+   "findings": {
+    "total": 14,
+    "errors": 1,
+    "warnings": 13,
+    "byRule": {
+     "duplicate-test-name": 1,
+     "parameterization-candidate": 12,
+     "duplicate-test": 1
+    }
+   },
+   "top": [
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "TokenField browser interactions > selection > deletes selection spanning token and text",
+      "TokenField browser interactions > insert and delete > deletes selection with Backspace key"
+     ],
+     "locations": [
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 586,
+       "endLine": 591,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L586-L591"
+      },
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 858,
+       "endLine": 863,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L858-L863"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "duplicate-test-name",
+     "severity": "warning",
+     "verdict": "name-collision",
+     "message": "2 tests in this file share the full title \"TokenField browser interactions > caret movement > skips over token with ArrowRight from end of preceding text\"",
+     "titles": [
+      "TokenField browser interactions > caret movement > skips over token with ArrowRight from end of preceding text",
+      "TokenField browser interactions > caret movement > skips over token with ArrowRight from end of preceding text"
+     ],
+     "locations": [
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 164,
+       "endLine": 175,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L164-L175"
+      },
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 202,
+       "endLine": 207,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L202-L207"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "TokenField browser interactions > caret movement > skips over token with ArrowLeft from start of following text",
+      "TokenField browser interactions > caret movement > skips over token with ArrowRight from end of preceding text"
+     ],
+     "locations": [
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 195,
+       "endLine": 200,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L195-L200"
+      },
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 202,
+       "endLine": 207,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L202-L207"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "TokenField browser interactions > caret movement > moves to field start with Home on single line",
+      "TokenField browser interactions > caret movement > moves to field end with End on single line"
+     ],
+     "locations": [
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 236,
+       "endLine": 242,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L236-L242"
+      },
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 244,
+       "endLine": 250,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L244-L250"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "TokenField browser interactions > caret movement > moves to field end with End on single line",
+      "TokenField browser interactions > caret movement > moves to previous line boundary with Home in multiline field"
+     ],
+     "locations": [
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 244,
+       "endLine": 250,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L244-L250"
+      },
+      {
+       "path": "packages/react-aria-components/test/TokenField.browser.test.tsx",
+       "line": 252,
+       "endLine": 258,
+       "url": "https://github.com/adobe/react-spectrum/blob/8681744bb18261b58bbbd6293594f33b4084ff39/packages/react-aria-components/test/TokenField.browser.test.tsx#L252-L258"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "supermemoryai/supermemory",
+   "url": "https://github.com/supermemoryai/supermemory",
+   "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
+   "language": "TypeScript",
+   "stars": 32271,
+   "starsToday": 11,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "60d66ae892cdb380d3a70aff2a82f391ac29bea8",
+   "scanMs": 1001,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 579,
+    "unresolved": 1,
+    "files": 42
+   },
+   "comparablePercent": 99.8,
+   "exclusions": [
+    {
+     "reason": "unresolved-context",
+     "files": 1,
+     "tests": 1
+    }
+   ],
+   "findings": {
+    "total": 36,
+    "errors": 1,
+    "warnings": 35,
+    "byRule": {
+     "parameterization-candidate": 34,
+     "duplicate-test": 1,
+     "near-duplicate-test": 1
+    }
+   },
+   "top": [
+    {
+     "rule": "duplicate-test",
+     "severity": "error",
+     "verdict": "redundant",
+     "message": "2 tests have identical bodies under an equivalent context",
+     "titles": [
+      "documentId derivation — memory vs document node > pure logic: documentId is falsy (undefined) when memory node has no documentId",
+      "documentId derivation — memory vs document node > pure logic: onOpenDocument being undefined makes the guard falsy"
+     ],
+     "locations": [
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 248,
+       "endLine": 253,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L248-L253"
+      },
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 255,
+       "endLine": 259,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L255-L259"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "near-duplicate-test",
+     "severity": "warning",
+     "verdict": "similar-uncertain",
+     "message": "2 tests execute the same behavior events in the same order under an equivalent context, but their normalized bodies differ; a supported normalization may explain the similarity, but equivalence is not proven, so the likely remedy is to cons",
+     "titles": [
+      "VersionChainIndex > getChain returns null for standalone memory (no parent, no children)",
+      "VersionChainIndex > getChain returns null for unknown ID"
+     ],
+     "locations": [
+      {
+       "path": "packages/memory-graph/src/__tests__/version-chain.test.ts",
+       "line": 38,
+       "endLine": 44,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/version-chain.test.ts#L38-L44"
+      },
+      {
+       "path": "packages/memory-graph/src/__tests__/version-chain.test.ts",
+       "line": 190,
+       "endLine": 194,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/version-chain.test.ts#L190-L194"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "10 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 10 tests form one cluster, reported as a single finding instead of 45 pairwise findings (span",
+     "titles": [
+      "Layout constants > SHORTCUTS_W is 160 (widened from 100)",
+      "Layout constants > CARD_W is 280 (unchanged)",
+      "Layout constants > TOTAL_W formula references both constants",
+      "Content area — scrollable and not truncated > contentPadStyle has maxHeight: 100"
+     ],
+     "locations": [
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 44,
+       "endLine": 46,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L44-L46"
+      },
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 48,
+       "endLine": 50,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L48-L50"
+      },
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 52,
+       "endLine": 54,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L52-L54"
+      },
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 61,
+       "endLine": 63,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L61-L63"
+      }
+     ],
+     "more": 6
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "8 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 8 tests form one cluster, reported as a single finding instead of 28 pairwise findings (spanni",
+     "titles": [
+      "Content area — scrollable and not truncated > contentPadStyle has overflowY: 'auto'",
+      "Content area — scrollable and not truncated > contentPadStyle has flex: '1 1 auto' (grows to fill card height)",
+      "KeyBadge styles — has background and border > KeyBadge style object contains backgroundColor",
+      "EyeIcon SVG component > EyeIcon SVG has aria-hidden='true'"
+     ],
+     "locations": [
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 65,
+       "endLine": 71,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L65-L71"
+      },
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 73,
+       "endLine": 78,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L73-L78"
+      },
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 92,
+       "endLine": 98,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L92-L98"
+      },
+      {
+       "path": "packages/memory-graph/src/__tests__/node-hover-popover.test.tsx",
+       "line": 163,
+       "endLine": 168,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/packages/memory-graph/src/__tests__/node-hover-popover.test.tsx#L163-L168"
+      }
+     ],
+     "more": 4
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "MCP — transport & auth (raw HTTP) > rejects an opaque API key as an invalid OAuth token",
+      "MCP — transport & auth (raw HTTP) > rejects a malformed OAuth bearer without API introspection"
+     ],
+     "locations": [
+      {
+       "path": "apps/mcp/e2e/auth.test.ts",
+       "line": 55,
+       "endLine": 64,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/apps/mcp/e2e/auth.test.ts#L55-L64"
+      },
+      {
+       "path": "apps/mcp/e2e/auth.test.ts",
+       "line": 66,
+       "endLine": 75,
+       "url": "https://github.com/supermemoryai/supermemory/blob/60d66ae892cdb380d3a70aff2a82f391ac29bea8/apps/mcp/e2e/auth.test.ts#L66-L75"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "assistant-ui/assistant-ui",
+   "url": "https://github.com/assistant-ui/assistant-ui",
+   "description": "Typescript/React Library for AI Chat 💬🚀",
+   "language": "TypeScript",
+   "stars": 13706,
+   "starsToday": 3,
+   "lists": [
+    "typescript"
+   ],
+   "defaultBranch": "main",
+   "headSha": "5d04ab7e1220e3a882b236d80656e4cc8d5242b4",
+   "scanMs": 23524,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 28092,
+    "unresolved": 774,
+    "files": 2246
+   },
+   "comparablePercent": 97.2,
+   "exclusions": [
+    {
+     "reason": "unresolved-context",
+     "files": 75,
+     "tests": 650
+    },
+    {
+     "reason": "order-dependent-state",
+     "files": 17,
+     "tests": 104
+    },
+    {
+     "reason": "registered-elsewhere",
+     "files": 3,
+     "tests": 20
+    }
+   ],
+   "findings": {
+    "total": 878,
+    "errors": 0,
+    "warnings": 878,
+    "byRule": {
+     "parameterization-candidate": 859,
+     "near-duplicate-test": 11,
+     "cross-file-duplicate": 8
+    }
+   },
+   "top": [
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "chat route > refuses a same-site browser request before calling the model",
+      "chat route > refuses a same-site browser request before calling the model"
+     ],
+     "locations": [
+      {
+       "path": "examples/with-elevenlabs-scribe/app/api/chat/route.test.ts",
+       "line": 18,
+       "endLine": 37,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/examples/with-elevenlabs-scribe/app/api/chat/route.test.ts#L18-L37"
+      },
+      {
+       "path": "examples/with-livekit/app/api/chat/route.test.ts",
+       "line": 18,
+       "endLine": 37,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/examples/with-livekit/app/api/chat/route.test.ts#L18-L37"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "chat route > serves same-origin requests",
+      "chat route > serves same-origin requests"
+     ],
+     "locations": [
+      {
+       "path": "examples/with-elevenlabs-scribe/app/api/chat/route.test.ts",
+       "line": 39,
+       "endLine": 73,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/examples/with-elevenlabs-scribe/app/api/chat/route.test.ts#L39-L73"
+      },
+      {
+       "path": "examples/with-livekit/app/api/chat/route.test.ts",
+       "line": 39,
+       "endLine": 73,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/examples/with-livekit/app/api/chat/route.test.ts#L39-L73"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "sanitizeTerminalText > removes a terminated DCS across lines",
+      "sanitizeTerminalText > removes a terminated DCS across lines"
+     ],
+     "locations": [
+      {
+       "path": "packages/markdown/src/ink/sanitizeTerminalText.test.ts",
+       "line": 5,
+       "endLine": 11,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/packages/markdown/src/ink/sanitizeTerminalText.test.ts#L5-L11"
+      },
+      {
+       "path": "packages/react-ink/src/sanitizeTerminalText.test.ts",
+       "line": 5,
+       "endLine": 36,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/packages/react-ink/src/sanitizeTerminalText.test.ts#L5-L36"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "sanitizeTerminalText > keeps the lines after an unterminated OSC",
+      "sanitizeTerminalText > keeps the lines after an unterminated OSC"
+     ],
+     "locations": [
+      {
+       "path": "packages/markdown/src/ink/sanitizeTerminalText.test.ts",
+       "line": 13,
+       "endLine": 23,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/packages/markdown/src/ink/sanitizeTerminalText.test.ts#L13-L23"
+      },
+      {
+       "path": "packages/react-ink/src/sanitizeTerminalText.test.ts",
+       "line": 38,
+       "endLine": 51,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/packages/react-ink/src/sanitizeTerminalText.test.ts#L38-L51"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "cross-file-duplicate",
+     "severity": "warning",
+     "verdict": "redundant",
+     "message": "2 tests across 2 files have identical bodies under an equivalent context",
+     "titles": [
+      "sanitizeTerminalText > removes a terminated DCS across lines",
+      "sanitizeTerminalText > removes a terminated DCS across lines"
+     ],
+     "locations": [
+      {
+       "path": "packages/react-ink/src/sanitizeTerminalText.test.ts",
+       "line": 5,
+       "endLine": 36,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/packages/react-ink/src/sanitizeTerminalText.test.ts#L5-L36"
+      },
+      {
+       "path": "packages/react-ink-markdown/src/sanitizeTerminalText.test.ts",
+       "line": 5,
+       "endLine": 36,
+       "url": "https://github.com/assistant-ui/assistant-ui/blob/5d04ab7e1220e3a882b236d80656e4cc8d5242b4/packages/react-ink-markdown/src/sanitizeTerminalText.test.ts#L5-L36"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  },
+  {
+   "name": "openfoodfacts/openfoodfacts-explorer",
+   "url": "https://github.com/openfoodfacts/openfoodfacts-explorer",
+   "description": "The next-generation frontend for OpenFoodFacts, made with SvelteKit",
+   "language": "Svelte",
+   "stars": 89,
+   "starsToday": 0,
+   "lists": [
+    "svelte"
+   ],
+   "defaultBranch": "main",
+   "headSha": "87261426685658b329cfbcbec4149e99f2d03c0a",
+   "scanMs": 773,
+   "incomplete": true,
+   "tests": {
+    "analyzed": 445,
+    "unresolved": 15,
+    "files": 60
+   },
+   "comparablePercent": 96.6,
+   "exclusions": [
+    {
+     "reason": "unresolved-context",
+     "files": 2,
+     "tests": 15
+    }
+   ],
+   "findings": {
+    "total": 35,
+    "errors": 0,
+    "warnings": 35,
+    "byRule": {
+     "parameterization-candidate": 35
+    }
+   },
+   "top": [
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "8 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 8 tests form one cluster, reported as a single finding instead of 28 pairwise findings (spanni",
+     "titles": [
+      "toLuceneString > handles a single include facet without a query",
+      "toLuceneString > handles a single exclude facet without a query",
+      "toLuceneString > handles multiple include values for the same facet",
+      "toLuceneString > handles multiple exclude values for the same facet"
+     ],
+     "locations": [
+      {
+       "path": "src/lib/facets.test.ts",
+       "line": 27,
+       "endLine": 33,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/facets.test.ts#L27-L33"
+      },
+      {
+       "path": "src/lib/facets.test.ts",
+       "line": 35,
+       "endLine": 41,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/facets.test.ts#L35-L41"
+      },
+      {
+       "path": "src/lib/facets.test.ts",
+       "line": 43,
+       "endLine": 49,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/facets.test.ts#L43-L49"
+      },
+      {
+       "path": "src/lib/facets.test.ts",
+       "line": 51,
+       "endLine": 57,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/facets.test.ts#L51-L57"
+      }
+     ],
+     "more": 4
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "7 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 7 tests form one cluster, reported as a single finding instead of 21 pairwise findings (spanni",
+     "titles": [
+      "Gs1Barcode.parse() > invalid input > rejects too-short digits",
+      "Gs1Barcode.parse() > invalid input > rejects wrong-length digits with valid-looking content",
+      "Gs1Barcode.parse() > invalid input > rejects EAN-13 with wrong checksum",
+      "Gs1Barcode.parse() > invalid input > rejects non-numeric string"
+     ],
+     "locations": [
+      {
+       "path": "src/lib/barcodes/gs1.test.ts",
+       "line": 83,
+       "endLine": 85,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/barcodes/gs1.test.ts#L83-L85"
+      },
+      {
+       "path": "src/lib/barcodes/gs1.test.ts",
+       "line": 87,
+       "endLine": 89,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/barcodes/gs1.test.ts#L87-L89"
+      },
+      {
+       "path": "src/lib/barcodes/gs1.test.ts",
+       "line": 91,
+       "endLine": 94,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/barcodes/gs1.test.ts#L91-L94"
+      },
+      {
+       "path": "src/lib/barcodes/gs1.test.ts",
+       "line": 96,
+       "endLine": 98,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/barcodes/gs1.test.ts#L96-L98"
+      }
+     ],
+     "more": 3
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "6 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row; 6 tests form one cluster, reported as a single finding instead of 15 pairwise findings (spanni",
+     "titles": [
+      "getServingSizeValidationResult > shows an error when the input has no number at all",
+      "getServingSizeValidationResult > shows an error when the input is only a number",
+      "getServingSizeValidationResult > shows a warning when the number is there but the unit is unknown",
+      "getServingSizeValidationResult > does not let punctuation contribute to identifying an unknown unit"
+     ],
+     "locations": [
+      {
+       "path": "src/lib/ui/edit-product-steps/nutrition.test.ts",
+       "line": 30,
+       "endLine": 34,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/ui/edit-product-steps/nutrition.test.ts#L30-L34"
+      },
+      {
+       "path": "src/lib/ui/edit-product-steps/nutrition.test.ts",
+       "line": 36,
+       "endLine": 40,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/ui/edit-product-steps/nutrition.test.ts#L36-L40"
+      },
+      {
+       "path": "src/lib/ui/edit-product-steps/nutrition.test.ts",
+       "line": 42,
+       "endLine": 46,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/ui/edit-product-steps/nutrition.test.ts#L42-L46"
+      },
+      {
+       "path": "src/lib/ui/edit-product-steps/nutrition.test.ts",
+       "line": 48,
+       "endLine": 52,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/ui/edit-product-steps/nutrition.test.ts#L48-L52"
+      }
+     ],
+     "more": 2
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "makeSiteRelativeUrlsAbsolute > rebases root-relative and page-relative URLs against the source page",
+      "makeSiteRelativeUrlsAbsolute > preserves fragment-only and absolute URLs"
+     ],
+     "locations": [
+      {
+       "path": "src/lib/api/staticPages.test.ts",
+       "line": 41,
+       "endLine": 60,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/api/staticPages.test.ts#L41-L60"
+      },
+      {
+       "path": "src/lib/api/staticPages.test.ts",
+       "line": 62,
+       "endLine": 72,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/api/staticPages.test.ts#L62-L72"
+      }
+     ],
+     "more": 0
+    },
+    {
+     "rule": "parameterization-candidate",
+     "severity": "warning",
+     "verdict": "consolidatable",
+     "message": "2 tests share identical structure but differ only in literal values; consolidate into one `test.each` table that keeps every case as its own row",
+     "titles": [
+      "getGs1Allocation() > prefers the most specific matching prefix",
+      "getGs1Allocation() > preserves leading zeros in zero-padded UPC-A barcodes: 0300000000000"
+     ],
+     "locations": [
+      {
+       "path": "src/lib/barcodes/gs1-prefixes.test.ts",
+       "line": 5,
+       "endLine": 10,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/barcodes/gs1-prefixes.test.ts#L5-L10"
+      },
+      {
+       "path": "src/lib/barcodes/gs1-prefixes.test.ts",
+       "line": 33,
+       "endLine": 45,
+       "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/blob/87261426685658b329cfbcbec4149e99f2d03c0a/src/lib/barcodes/gs1-prefixes.test.ts#L33-L45"
+      }
+     ],
+     "more": 0
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "name": "twbs/bootstrap",
+   "reason": "analysis failed"
+  }
+ ]
+}
