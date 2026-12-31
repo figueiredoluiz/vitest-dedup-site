@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T04:48:50.462Z",
+ "updatedAt": "2026-12-31T04:53:40.208Z",
  "days": [
   {
    "date": "2026-10-19",
@@ -803,6 +803,17 @@
    "findings": 4641,
    "errors": 45,
    "skipped": 3
+  },
+  {
+   "date": "2026-12-31",
+   "source": "github-trending-daily",
+   "analyzerVersion": "0.13.0",
+   "scanned": 64,
+   "repos": 21,
+   "tests": 197846,
+   "findings": 3733,
+   "errors": 22,
+   "skipped": 4
   }
  ],
  "repos": {
@@ -1350,9 +1361,20 @@
      "comparablePercent": 98.2,
      "findings": 89,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 9,
+     "analyzerVersion": "0.13.0",
+     "headSha": "f68b08a2c80f28c36734879fefc83c2889a0aebb",
+     "stars": 96597,
+     "tests": 4702,
+     "comparablePercent": 98.2,
+     "findings": 89,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-14"
+   "latest": "2026-12-31"
   },
   "flizzywine/dsh-tavern": {
    "name": "flizzywine/dsh-tavern",
@@ -1605,9 +1627,20 @@
      "comparablePercent": 97.3,
      "findings": 47,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 18,
+     "analyzerVersion": "0.13.0",
+     "headSha": "79b353201b33a7f80feb144aa8c64c1bc5d3c78d",
+     "stars": 92,
+     "tests": 554,
+     "comparablePercent": 96.9,
+     "findings": 47,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-29"
+   "latest": "2026-12-31"
   },
   "supabase/supabase": {
    "name": "supabase/supabase",
@@ -1918,9 +1951,20 @@
      "comparablePercent": 98.4,
      "findings": 12,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 20,
+     "analyzerVersion": "0.13.0",
+     "headSha": "f6fd1be96feef8790156e4cc610639d0e79c8675",
+     "stars": 684,
+     "tests": 64,
+     "comparablePercent": 98.4,
+     "findings": 12,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-29"
+   "latest": "2026-12-31"
   },
   "stablyai/orca": {
    "name": "stablyai/orca",
@@ -2779,9 +2823,20 @@
      "comparablePercent": 77.6,
      "findings": 76,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 13,
+     "analyzerVersion": "0.13.0",
+     "headSha": "0894141bf8b63f5274f23244ba24cd7c072716cb",
+     "stars": 27333,
+     "tests": 735,
+     "comparablePercent": 77.6,
+     "findings": 76,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "google-gemini/gemini-cli": {
    "name": "google-gemini/gemini-cli",
@@ -3188,9 +3243,20 @@
      "comparablePercent": 91.4,
      "findings": 21,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 4,
+     "analyzerVersion": "0.13.0",
+     "headSha": "35b0ed03c531acc38b9c101734a1ef421201c4b9",
+     "stars": 226594,
+     "tests": 1232,
+     "comparablePercent": 80.7,
+     "findings": 27,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-03"
+   "latest": "2026-12-31"
   },
   "thedotmack/claude-mem": {
    "name": "thedotmack/claude-mem",
@@ -4121,9 +4187,20 @@
      "comparablePercent": 99.3,
      "findings": 8,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 12,
+     "analyzerVersion": "0.13.0",
+     "headSha": "d505845f918e946ec300af7b36efc107e2f66e9e",
+     "stars": 41640,
+     "tests": 134,
+     "comparablePercent": 99.3,
+     "findings": 8,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "frappe/crm": {
    "name": "frappe/crm",
@@ -4826,9 +4903,20 @@
      "comparablePercent": 100,
      "findings": 13,
      "errors": 1
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 16,
+     "analyzerVersion": "0.13.0",
+     "headSha": "58eba220a4fe0d288c09dd98978bffea25ee5a73",
+     "stars": 3516,
+     "tests": 142,
+     "comparablePercent": 100,
+     "findings": 13,
+     "errors": 1
     }
    ],
-   "latest": "2026-12-28"
+   "latest": "2026-12-31"
   },
   "vaibhav-kakde-in/mdhero": {
    "name": "vaibhav-kakde-in/mdhero",
@@ -6046,9 +6134,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 14,
+     "analyzerVersion": "0.13.0",
+     "headSha": "a304abf2afcf2d2e89db658431f2a1ae52b5ebf1",
+     "stars": 2322,
+     "tests": 5,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "mainsail-crew/mainsail": {
    "name": "mainsail-crew/mainsail",
@@ -6493,9 +6592,20 @@
      "comparablePercent": 92,
      "findings": 1574,
      "errors": 7
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 3,
+     "analyzerVersion": "0.13.0",
+     "headSha": "28237ed7e82f60b412720f2ec8e76fe97b20c9ff",
+     "stars": 117192,
+     "tests": 49600,
+     "comparablePercent": 92,
+     "findings": 1574,
+     "errors": 7
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "processing/p5.js": {
    "name": "processing/p5.js",
@@ -8072,9 +8182,20 @@
      "comparablePercent": 93.7,
      "findings": 192,
      "errors": 7
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 5,
+     "analyzerVersion": "0.13.0",
+     "headSha": "3c4dcc92f839c16ec5c106d0697c1b7887eaf62c",
+     "stars": 98143,
+     "tests": 7172,
+     "comparablePercent": 92.9,
+     "findings": 197,
+     "errors": 7
     }
    ],
-   "latest": "2026-12-28"
+   "latest": "2026-12-31"
   },
   "vercel-labs/skills": {
    "name": "vercel-labs/skills",
@@ -8111,9 +8232,20 @@
      "comparablePercent": 88,
      "findings": 13,
      "errors": 1
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 8,
+     "analyzerVersion": "0.13.0",
+     "headSha": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+     "stars": 45850,
+     "tests": 1272,
+     "comparablePercent": 88.4,
+     "findings": 13,
+     "errors": 1
     }
    ],
-   "latest": "2026-12-24"
+   "latest": "2026-12-31"
   },
   "CNCKitchen/ScanRuler": {
    "name": "CNCKitchen/ScanRuler",
@@ -9283,9 +9415,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 10,
+     "analyzerVersion": "0.13.0",
+     "headSha": "8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4",
+     "stars": 162560,
+     "tests": 4,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "vercel/next.js": {
    "name": "vercel/next.js",
@@ -10394,9 +10537,20 @@
      "comparablePercent": 98.4,
      "findings": 636,
      "errors": 2
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 2,
+     "analyzerVersion": "0.13.0",
+     "headSha": "ec47190da03da0f7022cb23c2f8bcf3c95c120a9",
+     "stars": 517445,
+     "tests": 67543,
+     "comparablePercent": 98.3,
+     "findings": 620,
+     "errors": 2
     }
    ],
-   "latest": "2026-12-28"
+   "latest": "2026-12-31"
   },
   "Unleash/unleash": {
    "name": "Unleash/unleash",
@@ -11123,9 +11277,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 19,
+     "analyzerVersion": "0.13.0",
+     "headSha": "a992a79f4036d91e7a83973d5671ebe4128d2481",
+     "stars": 192,
+     "tests": 62,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-09"
+   "latest": "2026-12-31"
   },
   "alibaba/open-code-review": {
    "name": "alibaba/open-code-review",
@@ -11607,9 +11772,20 @@
      "comparablePercent": 100,
      "findings": 53,
      "errors": 1
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 17,
+     "analyzerVersion": "0.13.0",
+     "headSha": "49d46a64a0b2cd00c7a0151e4827bdfc66187d17",
+     "stars": 1877,
+     "tests": 945,
+     "comparablePercent": 100,
+     "findings": 53,
+     "errors": 1
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "motion-canvas/motion-canvas": {
    "name": "motion-canvas/motion-canvas",
@@ -11790,9 +11966,20 @@
      "comparablePercent": 100,
      "findings": 59,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 21,
+     "analyzerVersion": "0.13.0",
+     "headSha": "f48c6cbcf22a75488a2b508bdf83381676e49736",
+     "stars": 1114,
+     "tests": 578,
+     "comparablePercent": 100,
+     "findings": 59,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "esengine/estella": {
    "name": "esengine/estella",
@@ -12883,9 +13070,20 @@
      "comparablePercent": 99.6,
      "findings": 24,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 1,
+     "analyzerVersion": "0.13.0",
+     "headSha": "41e7871a299d33904ef524c9a18875d99d49b572",
+     "stars": 32343,
+     "tests": 477,
+     "comparablePercent": 99.6,
+     "findings": 24,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "ggml-org/llama.cpp": {
    "name": "ggml-org/llama.cpp",
@@ -13045,9 +13243,20 @@
      "comparablePercent": 92.9,
      "findings": 382,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 11,
+     "analyzerVersion": "0.13.0",
+     "headSha": "bf43f06d4f2eeb2e9aef0e30b346ecfb6a8fa443",
+     "stars": 33982,
+     "tests": 8921,
+     "comparablePercent": 93.6,
+     "findings": 387,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-09"
+   "latest": "2026-12-31"
   },
   "krillinai/OpenCreator": {
    "name": "krillinai/OpenCreator",
@@ -13633,9 +13842,20 @@
      "comparablePercent": 98.8,
      "findings": 297,
      "errors": 3
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 7,
+     "analyzerVersion": "0.13.0",
+     "headSha": "f44c33bcec0ced76df3ebbfec32be7d7115a166b",
+     "stars": 3148,
+     "tests": 5374,
+     "comparablePercent": 98.8,
+     "findings": 297,
+     "errors": 3
     }
    ],
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   "elie222/inbox-zero": {
    "name": "elie222/inbox-zero",
@@ -13874,9 +14094,20 @@
      "comparablePercent": 100,
      "findings": 0,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 15,
+     "analyzerVersion": "0.13.0",
+     "headSha": "0352f7cf2ca479365503629f964d7b67432e6375",
+     "stars": 26595,
+     "tests": 3,
+     "comparablePercent": 100,
+     "findings": 0,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-12"
+   "latest": "2026-12-31"
   },
   "EthanYoQ/Pagekin": {
    "name": "EthanYoQ/Pagekin",
@@ -14637,9 +14868,20 @@
      "comparablePercent": 27.7,
      "findings": 198,
      "errors": 0
+    },
+    {
+     "date": "2026-12-31",
+     "rank": 6,
+     "analyzerVersion": "0.13.0",
+     "headSha": "ee79b756dbf60123d633d7d664f78b691df4d431",
+     "stars": 18200,
+     "tests": 48327,
+     "comparablePercent": 25.3,
+     "findings": 237,
+     "errors": 0
     }
    ],
-   "latest": "2026-12-25"
+   "latest": "2026-12-31"
   },
   "readest/readest": {
    "name": "readest/readest",
